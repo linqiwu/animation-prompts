@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "library_version": "35c9f66ffa3ffd8ee2ac374542460834afe9ad247e89c89ae62a5ae43758e90f",
+  "library_version": "a2282f184b8ee0b8485d772ed80946dd1c09b8350814b65ad62e59efdef8ce51",
   "prompt_count": 341,
   "entries": [
     {
@@ -71,9 +71,9 @@
       "name": "粒子聚形",
       "kind": "prompt",
       "path": "风格提示词/A-G_代码样片/B3_粒子聚形.md",
-      "sha256": "215d1bb692a5fdee188784ec3ef3ba93da9c022ee8b9c3dcc6cc6c34d9fd8738",
-      "bytes": 10522,
-      "lines": 141
+      "sha256": "2a784814e01c2ca003b6c5c2ddb1cffb84b0f57f45e6416543b95eecaaf66af1",
+      "bytes": 5627,
+      "lines": 73
     },
     {
       "id": "B4",
@@ -98,9 +98,9 @@
       "name": "水墨晕开",
       "kind": "prompt",
       "path": "风格提示词/A-G_代码样片/C1_水墨晕开.md",
-      "sha256": "939277acb67e43640046bdc1e9fec40e9ad5679901adac5d01c42b86a7a4c7cf",
-      "bytes": 4610,
-      "lines": 104
+      "sha256": "acebaa23c8f14b1507e01ea4fbc7843d3951503acc0afd4a8494507a77f0e348",
+      "bytes": 2113,
+      "lines": 33
     },
     {
       "id": "C2",
@@ -242,1341 +242,1341 @@
       "name": "Creative Mode",
       "kind": "prompt",
       "path": "风格提示词/H_现成版式/H10_Creative Mode.md",
-      "sha256": "807a285d267b1fb5fbd41a44c76e55649576616ebbf0a76d4189465a48afc168",
-      "bytes": 2752,
-      "lines": 54
+      "sha256": "b940fc55f995be713ca10672c04d8ac74248ba9e47f716dfce0efadac4d6c68f",
+      "bytes": 203,
+      "lines": 8
     },
     {
       "id": "H11",
       "name": "Daisy Days",
       "kind": "prompt",
       "path": "风格提示词/H_现成版式/H11_Daisy Days.md",
-      "sha256": "3b2673c4cea4ea95e38c35b88ea8679fd93d5c7591b90e0e772a7e8a6fc57993",
-      "bytes": 3364,
-      "lines": 71
+      "sha256": "1eb37a3330e3632ca92bdca3e4160fdedd1126c3a4f5e57c049004ea40d21fac",
+      "bytes": 222,
+      "lines": 8
     },
     {
       "id": "H12",
       "name": "Editorial Forest",
       "kind": "prompt",
       "path": "风格提示词/H_现成版式/H12_Editorial Forest.md",
-      "sha256": "81a7d24e39b368f055dad95197f3091d23f78b620d8ff54e9f60f6195f729b65",
-      "bytes": 2265,
-      "lines": 49
+      "sha256": "69e0a8ca40a52e2fdf866f1f6cef05d96ddacc6ca61bd343c13cadf63a34ee69",
+      "bytes": 220,
+      "lines": 8
     },
     {
       "id": "H1",
       "name": "Biennale Yellow",
       "kind": "prompt",
       "path": "风格提示词/H_现成版式/H1_Biennale Yellow.md",
-      "sha256": "ec8d2be1453aadd39df723f5365c22c8509e10381672991e5fe40c1867301e6b",
-      "bytes": 6480,
-      "lines": 106
+      "sha256": "bd3ebd66119b3e324bda4e689aa4e2c1b6cf33151488c8613cae688416aa681a",
+      "bytes": 3736,
+      "lines": 63
     },
     {
       "id": "H2",
       "name": "BlockFrame",
       "kind": "prompt",
       "path": "风格提示词/H_现成版式/H2_BlockFrame.md",
-      "sha256": "d23c2cf9dd78b32da7bc8c59dde40d5c557d38c78e0f6d8f6795734d958b58a7",
-      "bytes": 2615,
-      "lines": 53
+      "sha256": "6f012dcf1094105a85f69e96e05705188aebadb6fc2da379a57c7480e958ef05",
+      "bytes": 219,
+      "lines": 8
     },
     {
       "id": "H3",
       "name": "Blue Professional",
       "kind": "prompt",
       "path": "风格提示词/H_现成版式/H3_Blue Professional.md",
-      "sha256": "4261eff10f8ad8d01aef2213b83ed0025f5ac2bd381362e9c9e1266cb4a7ccb0",
-      "bytes": 2642,
-      "lines": 53
+      "sha256": "dd957f36b685c7996c4b6031164323e08b1356d942c462ada207511f5bfe1273",
+      "bytes": 206,
+      "lines": 8
     },
     {
       "id": "H4",
       "name": "Bold Poster",
       "kind": "prompt",
       "path": "风格提示词/H_现成版式/H4_Bold Poster.md",
-      "sha256": "782cbfb5ba6f3132531eff3e6f1c6f9bf999c89531a2d3e0fdd09b4d08bc553a",
-      "bytes": 2697,
-      "lines": 59
+      "sha256": "fcdf275ba727ad58726f7fdc4eeb30a27f546e03c638e9e0e976a470e8f56dc6",
+      "bytes": 226,
+      "lines": 8
     },
     {
       "id": "H5",
       "name": "Broadside",
       "kind": "prompt",
       "path": "风格提示词/H_现成版式/H5_Broadside.md",
-      "sha256": "f684c49b14f0cc17ff7db3db2bb2f136ba693f057d52792784363b2a2bb91f15",
-      "bytes": 2373,
-      "lines": 53
+      "sha256": "40846c4a0b2e2fdc2ec0d0d391b35c29c3cce16a7a46fc2d7e5e7dc92c6154ff",
+      "bytes": 212,
+      "lines": 8
     },
     {
       "id": "H6",
       "name": "Capsule",
       "kind": "prompt",
       "path": "风格提示词/H_现成版式/H6_Capsule.md",
-      "sha256": "2dafb74ab43f7915e5761e4ac64aebee05a8f935cb1ae97e2b3692a812e692e9",
-      "bytes": 2068,
-      "lines": 44
+      "sha256": "3e1419146c4dc96706efccf73e6cb371d0fee8b613ddbd9ac7e5b4a899791189",
+      "bytes": 218,
+      "lines": 8
     },
     {
       "id": "H7",
       "name": "Cartesian",
       "kind": "prompt",
       "path": "风格提示词/H_现成版式/H7_Cartesian.md",
-      "sha256": "451a9fb9c3e6bbbaef311b2e5cb75ef229016cdefeb5388f079a531967400160",
-      "bytes": 2668,
-      "lines": 50
+      "sha256": "9cbc4b078b66b93e9de5ae187bb4538d44d6b4e88cda4c495c904489ee8f11ae",
+      "bytes": 230,
+      "lines": 8
     },
     {
       "id": "H8",
       "name": "Cobalt Grid",
       "kind": "prompt",
       "path": "风格提示词/H_现成版式/H8_Cobalt Grid.md",
-      "sha256": "351a7995e90a9d44cbe30f73671455cfa93ab11d97ecfdaa0ff42d2cfee2bef0",
-      "bytes": 2311,
-      "lines": 49
+      "sha256": "3608a80b5e7892aea8cb6e01c5adbe50ba55c4a1e523d560d3df50ee1d5c481e",
+      "bytes": 188,
+      "lines": 8
     },
     {
       "id": "H9",
       "name": "Coral",
       "kind": "prompt",
       "path": "风格提示词/H_现成版式/H9_Coral.md",
-      "sha256": "d1104d2f66d0f58baca88ea69161bc399269f12ae6b438b6e395aeeb9a8572e3",
-      "bytes": 2218,
-      "lines": 52
+      "sha256": "65bb45d82b8a427eef14783366179a7f782136ffc7f10471ad424aec91892cab",
+      "bytes": 190,
+      "lines": 8
     },
     {
       "id": "K10",
       "name": "粉笔黑板",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K10_粉笔黑板.md",
-      "sha256": "8bc220c0368c1bd34becb9ffc080c8f3f8d879b0638d2ee6ff50556d7e5783d1",
-      "bytes": 4357,
-      "lines": 100
+      "sha256": "e96fc017c7e442fb22589ec55f36784b65e23f48fff7e4f2d65c2a51fa9d8e3d",
+      "bytes": 204,
+      "lines": 9
     },
     {
       "id": "K11",
       "name": "手账笔记",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K11_手账笔记.md",
-      "sha256": "74e28fe1058ad9f79441cc9fda6b2c3811372540235b2029d71add170ef46886",
-      "bytes": 3291,
-      "lines": 79
+      "sha256": "333203dbc28be3e4ecab636f1ea40e4eed736acb8d3de9bb62093af590437007",
+      "bytes": 219,
+      "lines": 9
     },
     {
       "id": "K12",
       "name": "报纸四格",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K12_报纸四格.md",
-      "sha256": "5ef6a536793d28a94f2a4b5bc561c47f44d7afb656f3297ad99c032a60363883",
-      "bytes": 3986,
-      "lines": 95
+      "sha256": "f53e0bb79915a1a4211d55b8818e656d371a3977144d39b56ee66e05a2662b76",
+      "bytes": 210,
+      "lines": 9
     },
     {
       "id": "K13",
       "name": "美漫网点",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K13_美漫网点.md",
-      "sha256": "22004e937cc428d58e766743b5d1e18808ec8f06ae557ca282664de73f22f526",
-      "bytes": 3043,
-      "lines": 69
+      "sha256": "f7496551e0cd62ea5da08f1a8acc3dd83e7ede4e1554b474b4caf942e0bd613b",
+      "bytes": 242,
+      "lines": 9
     },
     {
       "id": "K14",
       "name": "波普",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K14_波普.md",
-      "sha256": "ea3967a5d9e0c95518dc4d275eae9a766b64b9f84886bace2a2258e48b9a5cb7",
-      "bytes": 2961,
-      "lines": 68
+      "sha256": "f1a3c457da564ec82241313706c5f09387243e6f57c885426e9a6326d3fd2567",
+      "bytes": 204,
+      "lines": 9
     },
     {
       "id": "K15",
       "name": "橡皮管 1930",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K15_橡皮管 1930.md",
-      "sha256": "c65b3f610974a90fb4fed9c3a497c0b2ee854b2f2cec2cb89e1fbf0cffbf0fcc",
-      "bytes": 4043,
-      "lines": 85
+      "sha256": "3e369d68c0af2ca1764c66567c557f44ba4a2c492c21449cd48575068d66169d",
+      "bytes": 233,
+      "lines": 9
     },
     {
       "id": "K16",
       "name": "中世纪现代",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K16_中世纪现代.md",
-      "sha256": "78a31e9b4b9d3478a6a9e688891b8860ddd43e3db1761dd726fc4504214abc04",
-      "bytes": 3039,
-      "lines": 67
+      "sha256": "7e23ddba46c7f801be6e8fc26b4b73460c5dea6ff63a1638b0a6b05b3b57a118",
+      "bytes": 248,
+      "lines": 9
     },
     {
       "id": "K17",
       "name": "几何",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K17_几何.md",
-      "sha256": "59bfa27500335693b9e531696970d003cd0ff6c5939a30bb8196e8cf2e42e196",
-      "bytes": 2850,
-      "lines": 70
+      "sha256": "11eefa798c11288e59f94008e68c82543bae7ef2904d96bd9f6e0028271256e3",
+      "bytes": 189,
+      "lines": 9
     },
     {
       "id": "K18",
       "name": "水彩",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K18_水彩.md",
-      "sha256": "65719cd2d290273cb80901b332e14e99bc927eabda821713fdedd65c1d6a33c1",
-      "bytes": 8961,
-      "lines": 179
+      "sha256": "d137987a34cc918a4a8fcaf92f91bd2f1764a728ca0cc7555d920b32d57a56c7",
+      "bytes": 195,
+      "lines": 9
     },
     {
       "id": "K19",
       "name": "厚涂",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K19_厚涂.md",
-      "sha256": "6b147d0b5a1db9ed6c56e48735a47e7e816a26ca20babe520607af15acef50ee",
-      "bytes": 3101,
-      "lines": 67
+      "sha256": "9fc0bdbccae55aae6b05d51e62870ab749edcecd707cc69161166f505cc641db",
+      "bytes": 186,
+      "lines": 9
     },
     {
       "id": "K1",
       "name": "扁平矢量",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K1_扁平矢量.md",
-      "sha256": "74416dc0b542f96610b59354d3a3574316c6c511b6964dcff0375f5f60378b36",
-      "bytes": 2895,
-      "lines": 59
+      "sha256": "2008666adc1b07b5bbfa2a9bb10b547336a30bab83c27b2b2bd37637b98b02b2",
+      "bytes": 270,
+      "lines": 8
     },
     {
       "id": "K20",
       "name": "剪纸",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K20_剪纸.md",
-      "sha256": "3a741a497ec545c24389ae7c4ba14f19010c501fef1e2201d02597c471828301",
-      "bytes": 3128,
-      "lines": 64
+      "sha256": "209e814ede6b8086bb6149c329ca82635ca8e5e9b9d4997befe4d6c79f99380c",
+      "bytes": 219,
+      "lines": 9
     },
     {
       "id": "K21",
       "name": "手工纸艺",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K21_手工纸艺.md",
-      "sha256": "aabf0645281a864c5b50f2ea433f398bb566b4b35670ec1b2cf4ae354e450d65",
-      "bytes": 4032,
-      "lines": 94
+      "sha256": "f73148119922eaaea87e657ae6c58d2819478232a8fef410e933f89bbe0bbe3e",
+      "bytes": 183,
+      "lines": 9
     },
     {
       "id": "K22",
       "name": "折纸",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K22_折纸.md",
-      "sha256": "81b26e7ce69389a7f142ff31c2fd6bb3b2c070d07763e33d7a58c07b35af67dc",
-      "bytes": 2429,
-      "lines": 58
+      "sha256": "1ba1a3134e6bb316d3debb1b589299053b716633127b07b5391846789ac56752",
+      "bytes": 161,
+      "lines": 9
     },
     {
       "id": "K23",
       "name": "拼贴",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K23_拼贴.md",
-      "sha256": "151393b5ae1e1b94316a089363111ade10b216ae31fe1552b1bb3826bd5793b7",
-      "bytes": 4238,
-      "lines": 92
+      "sha256": "be2538c569c48da014e4c70b9fafad60f2e9f6ccaeaa4d32b11ac83873bb6edd",
+      "bytes": 198,
+      "lines": 9
     },
     {
       "id": "K24",
       "name": "粘土",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K24_粘土.md",
-      "sha256": "1bafa3c2a0b822803864eede952223f5c0a190d4c5c4eeb4600ab216ebcf1517",
-      "bytes": 3479,
-      "lines": 75
+      "sha256": "e239494d143d9182eeddae864d5c53cab5be1b097b1d62005092cd2828deff7b",
+      "bytes": 186,
+      "lines": 9
     },
     {
       "id": "K25",
       "name": "皮克斯式 3D",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K25_皮克斯式 3D.md",
-      "sha256": "9e64cad4c7743e5885f0a63a3c294d0968f5fbd0c704ce79d7a0896365b74377",
-      "bytes": 3588,
-      "lines": 75
+      "sha256": "878177de06a731dadb4c16f5fdc304dd9a8ede0eb31598f096339f08c16a6031",
+      "bytes": 225,
+      "lines": 9
     },
     {
       "id": "K26",
       "name": "卡通渲染 3D",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K26_卡通渲染 3D.md",
-      "sha256": "546387d5f3d64a141ff0211f935a22bd7f565ba66e189f810d83e7204f83bc5d",
-      "bytes": 3217,
-      "lines": 76
+      "sha256": "648cb0a0fce91ee5bafb80a72ac024fc50b027ec3f9bdf381ffe91dc8b45b66d",
+      "bytes": 226,
+      "lines": 9
     },
     {
       "id": "K27",
       "name": "低多边形",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K27_低多边形.md",
-      "sha256": "f86fe1062a27abeed561adfb2166b5739e682377da554b78e73ea16aff53b8d5",
-      "bytes": 2723,
-      "lines": 56
+      "sha256": "20ae86d4037c8d0da97184c2dc6e7f43f464c2ed8b114ceb1a4b1449a8f9b7f3",
+      "bytes": 177,
+      "lines": 9
     },
     {
       "id": "K28",
       "name": "像素",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K28_像素.md",
-      "sha256": "32d6ffcc037132da8bad44a05aafa4b5e2f1b79ccb4dc315f911a45a8429be92",
-      "bytes": 2702,
-      "lines": 52
+      "sha256": "da346f43b0af0b5cf138301b5b157386c78726aafeb0a8dae35b793cf304d476",
+      "bytes": 174,
+      "lines": 9
     },
     {
       "id": "K29",
       "name": "蓝图",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K29_蓝图.md",
-      "sha256": "a2bf07ecb80fb9fe6eb453c2cb4c8c060f30fb7f1b0eaddaba522078633c64ed",
-      "bytes": 3093,
-      "lines": 67
+      "sha256": "3c5ee24f5ee12d70a50769af6d7f20f51f97a6984c64aa6ce4acdf5249e79361",
+      "bytes": 180,
+      "lines": 9
     },
     {
       "id": "K2",
       "name": "Q 版",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K2_Q 版.md",
-      "sha256": "cf5a9d09f8f5fd4821fe819f66b59537930c8a839c4156f59bda44425157e847",
-      "bytes": 3710,
-      "lines": 74
+      "sha256": "cce91700945f679f58d9086d032f2a22e90fc055bcae64868dccfc03818b1077",
+      "bytes": 249,
+      "lines": 8
     },
     {
       "id": "K30",
       "name": "说明书线稿",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K30_说明书线稿.md",
-      "sha256": "bf78a9f33d936e6edaee47de43f2dc516ef9b158d69955b2408267e582b6a84d",
-      "bytes": 2784,
-      "lines": 61
+      "sha256": "b11627fe9c965bc8d7389e8ccbe48181c05dbec8bbd0b17ac9725a433e410dce",
+      "bytes": 192,
+      "lines": 9
     },
     {
       "id": "K31",
       "name": "平铺整理",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K31_平铺整理.md",
-      "sha256": "9e0e7bc93a2dddf6d899760600dfa4584fa06224bc6b665cf4313a96bbb11386",
-      "bytes": 3946,
-      "lines": 79
+      "sha256": "420e0cba69c14e5e77a086ba3242aa0957986ebfb717e2aff2d41d5ae8fa5ba7",
+      "bytes": 221,
+      "lines": 9
     },
     {
       "id": "K32",
       "name": "积木",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K32_积木.md",
-      "sha256": "3dadcc0ce1ef35344aa748e1c52d7fa24589b7e164ba7ae01fef01295d7934c6",
-      "bytes": 2488,
-      "lines": 50
+      "sha256": "f63f5c1aaade5b03ba834601fd7bdd078b5adb864346a6eaf25c03279fb30d8c",
+      "bytes": 182,
+      "lines": 9
     },
     {
       "id": "K33",
       "name": "地铁图",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K33_地铁图.md",
-      "sha256": "7c34e51545c89091858fedd067e16c076c3b694e4094f98e5fab89193c238600",
-      "bytes": 3372,
-      "lines": 67
+      "sha256": "918503601ab096adef79f16ecf90e248fbd7879c2a0f23f3361ce3c727a6a180",
+      "bytes": 168,
+      "lines": 9
     },
     {
       "id": "K34",
       "name": "赛博霓虹",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K34_赛博霓虹.md",
-      "sha256": "342ee5f131b9fcab03246b92f783fec6bb9237331dc4849feb8cde7e76c8dbae",
-      "bytes": 2334,
-      "lines": 53
+      "sha256": "d71030493afd31fbe7f7a34bf979657c2e49e77baf899cb79b7e7ffde7d0f422",
+      "bytes": 165,
+      "lines": 9
     },
     {
       "id": "K35",
       "name": "旧学院风",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K35_旧学院风.md",
-      "sha256": "f539ba58c05ee55df6d5861d9191df092844c557efd641f78dff6e5f66a74a7f",
-      "bytes": 3715,
-      "lines": 80
+      "sha256": "ff29d584bda9ec23cf9c3411ae768d2e04d5391f6002cd949e82419a445db5f5",
+      "bytes": 189,
+      "lines": 9
     },
     {
       "id": "K36",
       "name": "丝网印刷",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K36_丝网印刷.md",
-      "sha256": "59506dddf5c05d83f17eed41fd1c42538fa7776e81c32098994f72372183b57d",
-      "bytes": 2624,
-      "lines": 63
+      "sha256": "ba21393874cd9c42b3952c65a5f13512eb423bb26ce643f47c4bf7803b74c9df",
+      "bytes": 201,
+      "lines": 9
     },
     {
       "id": "K37",
       "name": "哥特",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K37_哥特.md",
-      "sha256": "848137fc765016096f17df64e3396b6bda655d768a870effffdcd2d71a7e33cf",
-      "bytes": 2781,
-      "lines": 66
+      "sha256": "9ca50c96450ff6c0622b967cb7d96bf77b46ae85a49d8f8a6940a31d6c52a7de",
+      "bytes": 186,
+      "lines": 9
     },
     {
       "id": "K38",
       "name": "情景喜剧",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K38_情景喜剧.md",
-      "sha256": "58f995eea12ac675de09801881ee4f2e6e0653635161fdac770de374955e1e09",
-      "bytes": 4099,
-      "lines": 85
+      "sha256": "80fe39c35a4a926e7a3a12ad70cff6d54d4a5ca1a6487cfb3e63a3579e384a90",
+      "bytes": 219,
+      "lines": 9
     },
     {
       "id": "K3",
       "name": "卡哇伊",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K3_卡哇伊.md",
-      "sha256": "8b163be51fbe54e85d1a6c14e1329b22f63c56b6ebc943c5e6943960f3dc7f9a",
-      "bytes": 2717,
-      "lines": 56
+      "sha256": "a1c83c0b408ff224ddef6af703b7c00651a0a3756824593d8cba83161013bc1d",
+      "bytes": 226,
+      "lines": 8
     },
     {
       "id": "K4",
       "name": "极简线条小人",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K4_极简线条小人.md",
-      "sha256": "a6e72ff5a4d7eafc9276eaa6ede962f1dc55313d025d0779e267a47b17dc2cd8",
-      "bytes": 1950,
-      "lines": 46
+      "sha256": "e5c6ad571f54186dd79cebf6553516ffb1c425d90850340abec9b960426e81e3",
+      "bytes": 208,
+      "lines": 8
     },
     {
       "id": "K5",
       "name": "孟菲斯扁平人",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K5_孟菲斯扁平人.md",
-      "sha256": "3994866e5d0400ff5bd79b6e04efe92357bc24d0ce1bd89dbdba761ab1a713d1",
-      "bytes": 3194,
-      "lines": 67
+      "sha256": "95d8d589c1493067c94ec3aab5ab65def00520a140f77dc0af2ac640c0429614",
+      "bytes": 203,
+      "lines": 8
     },
     {
       "id": "K6",
       "name": "清线漫画",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K6_清线漫画.md",
-      "sha256": "5400721333cc65e8e7ed857e2cc42da30df1a33426aa3f3dc192f32f1da6ceb4",
-      "bytes": 3002,
-      "lines": 60
+      "sha256": "1ab896e3782dddd570b4244c263c4fba7ed675efb20f699d1150fecf20fab630",
+      "bytes": 205,
+      "lines": 8
     },
     {
       "id": "K7",
       "name": "日式动画",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K7_日式动画.md",
-      "sha256": "83b66e3916f35c8f8292b526d1c1642f600ae3450b8d5f44216fcd396c84367f",
-      "bytes": 5021,
-      "lines": 95
+      "sha256": "766225c683dc0e257fbf1f5877e51deac7e924e0ee10383a8fb290347bf0d8f6",
+      "bytes": 223,
+      "lines": 8
     },
     {
       "id": "K8",
       "name": "绘本",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K8_绘本.md",
-      "sha256": "55c0da3ff4099f5849bb91e38f656f0ef28583b5cff26cbbeb422fb0e371ae62",
-      "bytes": 3352,
-      "lines": 71
+      "sha256": "10e85f963757d55d4938976cf4e64f7686021f2066699b59640313d48681d6c4",
+      "bytes": 211,
+      "lines": 8
     },
     {
       "id": "K9",
       "name": "涂鸦",
       "kind": "prompt",
       "path": "风格提示词/K_卡通画风/K9_涂鸦.md",
-      "sha256": "d33409e265e9f908eb83759bfc5938c9daa3984ae2a8db0d07b18571ca7a9e1f",
-      "bytes": 2999,
-      "lines": 67
+      "sha256": "112fcca15eb45a3d20894fba7e1de8706201cac9a2a3d29eda2cb3fc5c1570fd",
+      "bytes": 205,
+      "lines": 9
     },
     {
       "id": "L10",
       "name": "工程方案比较墙",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L10_工程方案比较墙.md",
-      "sha256": "045ed08f3b0a33a2c93c681885e6367871e36902a7d341aaf5df9c35e884f60c",
-      "bytes": 21192,
-      "lines": 277
+      "sha256": "0dd7d505b95808599e47896fa468078338e5bd13b0eb2390e7231d5c9afd696b",
+      "bytes": 13655,
+      "lines": 134
     },
     {
       "id": "L11",
       "name": "激光点云扫描",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L11_激光点云扫描.md",
-      "sha256": "6945aff09e5fa2f87af9e5590283de14bdbd84430234219a2c6da3851bfa9f7e",
-      "bytes": 18585,
-      "lines": 231
+      "sha256": "978079b800453f9a637a2b975873dcdf0048a3c456250ee5aa8e9024ad43d827",
+      "bytes": 13454,
+      "lines": 130
     },
     {
       "id": "L12",
       "name": "白模投影",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L12_白模投影.md",
-      "sha256": "a57267c3f97199aad6e0a0e0497de4406ed0bb509f57fb6ca3a85a1b0a7e83b4",
-      "bytes": 20801,
-      "lines": 244
+      "sha256": "c4666b20f8a10cc6d38016112a0b428faf02baa232506f3f815563964a29bfd3",
+      "bytes": 13906,
+      "lines": 127
     },
     {
       "id": "L13",
       "name": "数据实体化",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L13_数据实体化.md",
-      "sha256": "c89cdc64fd51d61defeeaecafb7c281d482a6f968a4aa722e66bd61d32dc27d2",
-      "bytes": 20362,
-      "lines": 247
+      "sha256": "1ebc77fb9a1fdfe55bd5a45bca10d04a06b62107743108693c1983cf3057846b",
+      "bytes": 13784,
+      "lines": 131
     },
     {
       "id": "L14",
       "name": "爆炸图拆解",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L14_爆炸图拆解.md",
-      "sha256": "b6a5fe81938739995628ef9990acd730f25a6961e670bbb174f9dc86b69e84ef",
-      "bytes": 19916,
-      "lines": 258
+      "sha256": "0a95582170595dba8076d95e891e0248ee76292300346833fa5f596a89950622",
+      "bytes": 13902,
+      "lines": 139
     },
     {
       "id": "L15",
       "name": "显微镜故事",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L15_显微镜故事.md",
-      "sha256": "3edc12d2f0a152f256cea36d16f836243bab2327bc7cc781602068093223128a",
-      "bytes": 20335,
-      "lines": 251
+      "sha256": "fa845f2a068f11ae169ab63efac04c02f8349f63fa652c065e7416c3ef3b4218",
+      "bytes": 13484,
+      "lines": 120
     },
     {
       "id": "L16",
       "name": "档案灯箱",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L16_档案灯箱.md",
-      "sha256": "86ce1dccca6a888271bde01c55ddfac09ad8b95741e4813e21981a893fd88a3b",
-      "bytes": 19324,
-      "lines": 217
+      "sha256": "31993dbcbfb91311d35cfe5a8b6de7581c45850d6844653c20f1537d71f90a5e",
+      "bytes": 13634,
+      "lines": 121
     },
     {
       "id": "L17",
       "name": "蜡笔儿童绘本",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L17_蜡笔儿童绘本.md",
-      "sha256": "322b7b694b1db9129e57e3c714454d917a42188c7d0bd31851f917cad3b1880c",
-      "bytes": 17534,
-      "lines": 226
+      "sha256": "b55ce58d0bbf0dfe33155086757dcc513a695eecfd345fe2ca2c2803f2321505",
+      "bytes": 11618,
+      "lines": 121
     },
     {
       "id": "L18",
       "name": "水彩笔刷",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L18_水彩笔刷.md",
-      "sha256": "6f0c75a1d1befce1e7f89ab74edd5457cc1bc95798551f12fc723a232a87149a",
-      "bytes": 36505,
-      "lines": 645
+      "sha256": "1991762f2d516f81ea03fb2816aaa97a1236914d90b81038f7e8b498a9e48888",
+      "bytes": 11373,
+      "lines": 125
     },
     {
       "id": "L19",
       "name": "中国水墨",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L19_中国水墨.md",
-      "sha256": "0c208956acef9ca6d39fee271cbd2e39dd843a6869d808c7f1f486d92cb32a2d",
-      "bytes": 18487,
-      "lines": 247
+      "sha256": "837117d24d623366289226490228fa847fe923138898190fb356ce164f980fdd",
+      "bytes": 11543,
+      "lines": 132
     },
     {
       "id": "L1",
       "name": "字幕新闻",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L1_字幕新闻.md",
-      "sha256": "98bcde6b71d370575eec5a615baf567762ce38462ea24ae6c9d74a22c3a84ac5",
-      "bytes": 21583,
-      "lines": 217
+      "sha256": "c65736dacd703ed3bb842ee9150cbd0fd0715bd732c3752561d03926f2fae9a5",
+      "bytes": 17459,
+      "lines": 149
     },
     {
       "id": "L20",
       "name": "油画厚涂",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L20_油画厚涂.md",
-      "sha256": "f46f4f0e9e15449257cd0f1c56ee79176c2899069690d1efa0a6392705553f32",
-      "bytes": 17079,
-      "lines": 232
+      "sha256": "f4d5c9412f3132ceffe017c9c8ae5160f112650271966fa0e12e5718668d6c5f",
+      "bytes": 12300,
+      "lines": 136
     },
     {
       "id": "L21",
       "name": "一笔画",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L21_一笔画.md",
-      "sha256": "397f8259b395baed85aaa3d3946f94bb5e9dc0d943f295042684de761eed7b35",
-      "bytes": 15625,
-      "lines": 200
+      "sha256": "d456f07612ffdbf7f6646184fad473aa2961950621e373a506843540001c910e",
+      "bytes": 11684,
+      "lines": 126
     },
     {
       "id": "L22",
       "name": "白板讲解",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L22_白板讲解.md",
-      "sha256": "0f4d7ccab5ff851768e5926e479fa7b62a0acf6a925cb11b79eb4906475b0bc5",
-      "bytes": 17873,
-      "lines": 222
+      "sha256": "e578b99643d97895f3dc18dd96e8345c7eeaaae2ca07f3d72c008597af4722ef",
+      "bytes": 12005,
+      "lines": 130
     },
     {
       "id": "L23",
       "name": "钢笔淡彩",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L23_钢笔淡彩.md",
-      "sha256": "4added34aaae4667f1da8d1fa2dd091b637c098c4f59df7e1f437163943f02c7",
-      "bytes": 18778,
-      "lines": 256
+      "sha256": "f8822bb9eadc987810fd97d2c0e28b72cb2ab25d626029d2cbd7965f360246b2",
+      "bytes": 12069,
+      "lines": 138
     },
     {
       "id": "L24",
       "name": "皮影戏",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L24_皮影戏.md",
-      "sha256": "a2850b89a5e1f694954f938e860fb616934d43e76892ef2a637ff40882c88a5c",
-      "bytes": 19388,
-      "lines": 239
+      "sha256": "ed9339a9d78bbb39f6245e983fc4738609bc3cee120df0f351fd3f51afaa2691",
+      "bytes": 13039,
+      "lines": 136
     },
     {
       "id": "L25",
       "name": "浮世绘",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L25_浮世绘.md",
-      "sha256": "c3372ef36d4e336372855a8ed1c045e418fe70fd3241ea12fac153ff1d627027",
-      "bytes": 20036,
-      "lines": 271
+      "sha256": "0a75b3d1aa106646a67f30022a4a3584a17b30cf591c56031016ed0b828b5627",
+      "bytes": 12737,
+      "lines": 124
     },
     {
       "id": "L26",
       "name": "红色窗花剪纸",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L26_红色窗花剪纸.md",
-      "sha256": "7759abf46b5fe622b48dda01aad24ed1564dae0188de61df8da11fd9e94c38ad",
-      "bytes": 19658,
-      "lines": 261
+      "sha256": "f4875ff7a9f840bf210d408889cb3ad85395be8af488432f456ba60568825b0f",
+      "bytes": 12730,
+      "lines": 122
     },
     {
       "id": "L27",
       "name": "纸雕灯影",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L27_纸雕灯影.md",
-      "sha256": "f2dbe0c52a528838abcaacd5333758751774542998b6803e03d2bf229aa4b7b0",
-      "bytes": 17090,
-      "lines": 221
+      "sha256": "49707cb7b451e2d8e0ddac1ef657a6b40d4eec264ed3b920bc7b67928f6d5a21",
+      "bytes": 12412,
+      "lines": 128
     },
     {
       "id": "L28",
       "name": "Risograph 丝网印刷",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L28_Risograph 丝网印刷.md",
-      "sha256": "61820c29530c0f2772391883fd100107ed795bdc4722756bc3a1a522d875aab6",
-      "bytes": 18051,
-      "lines": 237
+      "sha256": "f04c21710d01bfb3a17106e69b851c161cd349ad9b5123e0f5e8b9d6119f4874",
+      "bytes": 12345,
+      "lines": 137
     },
     {
       "id": "L29",
       "name": "复古半调案卷",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L29_复古半调案卷.md",
-      "sha256": "be6232471e631cb0a021a16a0e2ef395d170b882da168efc1169e7af2592a0ba",
-      "bytes": 20053,
-      "lines": 267
+      "sha256": "d1a1a70b0d3952732eeae26dcd64e7ab205abc10599f6fbcc266b225e645980e",
+      "bytes": 12700,
+      "lines": 134
     },
     {
       "id": "L2",
       "name": "1920 年代新闻片",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L2_1920 年代新闻片.md",
-      "sha256": "f0212f20deb1be2eb56de35b630bfb1932376063bee1b22beed93be1ead5394e",
-      "bytes": 24217,
-      "lines": 255
+      "sha256": "01474f29276d27a23551075e2f56618da24f64393356ffbf61abf673e6e3b6bc",
+      "bytes": 18017,
+      "lines": 148
     },
     {
       "id": "L30",
       "name": "木刻版画",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L30_木刻版画.md",
-      "sha256": "8ae83aadb826ba0dda05bfd5c39b4eac6bcb1c3f1f4fe4d8d9a8b85d7a1ce41f",
-      "bytes": 17951,
-      "lines": 244
+      "sha256": "417684eef67f67c33b66a012781c5b814bab0e6f4ebd4c3dc799baab317582cc",
+      "bytes": 12466,
+      "lines": 134
     },
     {
       "id": "L31",
       "name": "铜版画",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L31_铜版画.md",
-      "sha256": "4d2fae00aad7ba2f20cac1f54bc85f3b38b5b32647229ae45df4592fe004ea43",
-      "bytes": 16939,
-      "lines": 214
+      "sha256": "f6c5910c9b5adc85797a86df3e0a5c85495277816cbd4c21a9b30b585fb3ea10",
+      "bytes": 12670,
+      "lines": 135
     },
     {
       "id": "L32",
       "name": "丝印旅行海报",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L32_丝印旅行海报.md",
-      "sha256": "5b28639724c40d624005214b87b87f0ceb949c19a18ffce37d5fa24e09a7c67a",
-      "bytes": 19148,
-      "lines": 269
+      "sha256": "3b908ca415dbdf1b4ff553c6b40127bb837eaeffe398431d17318e6e6898ded5",
+      "bytes": 13350,
+      "lines": 152
     },
     {
       "id": "L33",
       "name": "瑞士动态排版",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L33_瑞士动态排版.md",
-      "sha256": "b11ed6a606e680809e9dba34d7a318c51470aa1136ca1dcfc7accaf9637f9c03",
-      "bytes": 14759,
-      "lines": 189
+      "sha256": "3aa42212e3ae31c6acad09c72cd7864702faf685e9314cb26e1069c40f4e6a8e",
+      "bytes": 11013,
+      "lines": 127
     },
     {
       "id": "L34",
       "name": "60s 间谍片头",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L34_60s 间谍片头.md",
-      "sha256": "d277d7ff791483a6effbf088a8c5a5ca1e9ec454b313a52ab594cbb60358aa1b",
-      "bytes": 17621,
-      "lines": 242
+      "sha256": "499f12309c499589709ddf1f40b3b3849705517caa4d292ca38ac315afeda1b8",
+      "bytes": 11715,
+      "lines": 128
     },
     {
       "id": "L35",
       "name": "装饰艺术",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L35_装饰艺术.md",
-      "sha256": "01a5467228f948c92fccd6a97e32c96635f814b28914e74c6495b3c0dcebeaa3",
-      "bytes": 17458,
-      "lines": 217
+      "sha256": "4478bf1be5b3d37d2c75dc0453bafadee88edf792d6b09d1df4b3918e05d6c6c",
+      "bytes": 12462,
+      "lines": 124
     },
     {
       "id": "L36",
       "name": "蓝图 · 工程制图",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L36_蓝图 · 工程制图.md",
-      "sha256": "6e19f115b84ed2cf79faa9d53f5bcf1b9b575b695e21400db66ff11f398a7270",
-      "bytes": 19687,
-      "lines": 270
+      "sha256": "6dc6f1646943b0bc1a43ea3aa88081b8d61f86fed0f74ddb0900d12f6515fd31",
+      "bytes": 12632,
+      "lines": 132
     },
     {
       "id": "L37",
       "name": "彩色玻璃窗",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L37_彩色玻璃窗.md",
-      "sha256": "9b52c9ad795f78e3fc4cc1e6601a139d58f76b63897de351a60fd7df4bdd9c80",
-      "bytes": 17655,
-      "lines": 246
+      "sha256": "ebb0b2eb77eb649edf762fea72a825916ee496a8b08e878ae2853a725a6e282b",
+      "bytes": 12239,
+      "lines": 135
     },
     {
       "id": "L38",
       "name": "象形运动图形",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L38_象形运动图形.md",
-      "sha256": "4126cce947b2a7bb7780dd776b143eaa45bd2d7f33051310b7566663d7b00bd8",
-      "bytes": 17334,
-      "lines": 212
+      "sha256": "4b56ace4d2c1156b4e37009390dae407ac9c215d6132e51ba81d44cc1a00d9e9",
+      "bytes": 12397,
+      "lines": 131
     },
     {
       "id": "L39",
       "name": "ASCII · CRT 终端",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L39_ASCII · CRT 终端.md",
-      "sha256": "3f948c08b043643f30962113215aa4885d48cf72d4a277bb248bbccd93117376",
-      "bytes": 16362,
-      "lines": 198
+      "sha256": "172e12ae20bbc101bdc4d29696b4ecab934ff6a1c63d4c126d77c64f44e18ed4",
+      "bytes": 12531,
+      "lines": 127
     },
     {
       "id": "L3",
       "name": "倒计时分屏",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L3_倒计时分屏.md",
-      "sha256": "e3c5e1ae1fa81d2de4eefefbd3e577f1a99c8aedae0e46aaa6888d67d8c5c7d9",
-      "bytes": 22873,
-      "lines": 242
+      "sha256": "364e50af48183deaf9e260b59a0d40e8ff77d30297be43a0cb0ef18e40aded59",
+      "bytes": 17372,
+      "lines": 144
     },
     {
       "id": "L40",
       "name": "数据叙事",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L40_数据叙事.md",
-      "sha256": "200b3dfa95844ca9f4cb3009ec60fe637670caa925e455552cf7f88c630c3c56",
-      "bytes": 17103,
-      "lines": 242
+      "sha256": "40cc774ab1d69f1e2a3b3235d3b15d783b11126b2c476b1c561cc982764b225c",
+      "bytes": 11671,
+      "lines": 135
     },
     {
       "id": "L41",
       "name": "等距信息图",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L41_等距信息图.md",
-      "sha256": "b7dba2341842afec4d2aae6d0190d4ec7f654ef249baca70b377377450880dca",
-      "bytes": 18196,
-      "lines": 234
+      "sha256": "f18bbcbbff6676e68093af90b21268208fa700e14cdd7c7d70466067014f478d",
+      "bytes": 12257,
+      "lines": 129
     },
     {
       "id": "L42",
       "name": "暗色科技发布",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L42_暗色科技发布.md",
-      "sha256": "97bf1afbd5315ebcf44bdc000a5fde2b689c1f4b193a7c3bff2a4da67802b6e9",
-      "bytes": 18154,
-      "lines": 235
+      "sha256": "5f529e7abc26e01e8b634de1620bfda35827e2158c6b06a4dafd26373e443cc8",
+      "bytes": 12444,
+      "lines": 129
     },
     {
       "id": "L43",
       "name": "活体实机录屏",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L43_活体实机录屏.md",
-      "sha256": "987420ebe35ae70be913a4d627c842b3607858f6eeb9d7688914a82cfea8a008",
-      "bytes": 19431,
-      "lines": 277
+      "sha256": "56847c5bd0cbd4a56edbe5b8775ec87e652a80b862e1cd9c5b3d315429646ebb",
+      "bytes": 11834,
+      "lines": 136
     },
     {
       "id": "L44",
       "name": "科幻全息界面",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L44_科幻全息界面.md",
-      "sha256": "020e8d622e533f26d0d4612524282c11590c952616e8f40c4de5ec3377a653a5",
-      "bytes": 21863,
-      "lines": 326
+      "sha256": "7214a11ba67238f78b4b619631c1bb6907e5eb113967ddb60f46a05a780bdb15",
+      "bytes": 12121,
+      "lines": 141
     },
     {
       "id": "L45",
       "name": "1930s 橡皮管卡通",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L45_1930s 橡皮管卡通.md",
-      "sha256": "f47551f4661469c87849dac5a13100833d5051d8a7d7f8dc07dc94a347bca860",
-      "bytes": 22727,
-      "lines": 298
+      "sha256": "2ac6fcb7ebd3b9fbe9affa43142ba1c8e621f864b8a0f2acded3cab60ed9f724",
+      "bytes": 13063,
+      "lines": 124
     },
     {
       "id": "L46",
       "name": "80 年代赛璐璐动画",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L46_80 年代赛璐璐动画.md",
-      "sha256": "8995037a956ae0aa775a62c27adf1b991d4fef5fcd160ee02e26edea3aac11e0",
-      "bytes": 18554,
-      "lines": 232
+      "sha256": "b52e3b3d68b592edc2ded1ca127ec75b7afdfd8fbefe03e62abb73bfc4fd3112",
+      "bytes": 12947,
+      "lines": 131
     },
     {
       "id": "L47",
       "name": "科幻情景喜剧卡通",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L47_科幻情景喜剧卡通.md",
-      "sha256": "958e72bdb21428279a2ca54e6eae5ee225fde7a5b85120d947deb4c4a1d6bf78",
-      "bytes": 16925,
-      "lines": 207
+      "sha256": "dec564c3fbd201ff64a2fa6111d7879b0a0f6b586fc439b6a6944448501d4105",
+      "bytes": 13044,
+      "lines": 133
     },
     {
       "id": "L48",
       "name": "50s 扁平卡通",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L48_50s 扁平卡通.md",
-      "sha256": "2802c472ac1fbde217e070a61309dc626e440aa091e4f09b68a373f1d609291e",
-      "bytes": 17246,
-      "lines": 215
+      "sha256": "ab9cfe364e63f20d0d6b51a8c55f690103beaad628ee1cebdae41bd7884e94bd",
+      "bytes": 12916,
+      "lines": 136
     },
     {
       "id": "L49",
       "name": "16-bit 像素 RPG",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L49_16-bit 像素 RPG.md",
-      "sha256": "6ad106388e2b76a14d01324c63a82c0df633e0f526580b975e9d16dac51513bf",
-      "bytes": 16134,
-      "lines": 215
+      "sha256": "556895ccc31c8c5bf73a8c647706b473de83f02618547ec398968aa39d0eb0fa",
+      "bytes": 11555,
+      "lines": 129
     },
     {
       "id": "L4",
       "name": "延时摄影交响",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L4_延时摄影交响.md",
-      "sha256": "bdc279272e8f124f9a16227203d32cfc60345cf052b2b4d379c36c71cc526ba2",
-      "bytes": 24538,
-      "lines": 257
+      "sha256": "4349f86f8fa9e156c6dfae8208ae64a849fbceabbe21fce036e0c89da9f871ca",
+      "bytes": 18786,
+      "lines": 154
     },
     {
       "id": "L50",
       "name": "HD-2D",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L50_HD-2D.md",
-      "sha256": "01cd9b23de7ef4a4266a321f520b85e05de1bdaed73530952ed87fd0a838748a",
-      "bytes": 17909,
-      "lines": 221
+      "sha256": "9a6ec8952676d283f6634a34fbd0feda3b8cb7723dca804fab24c6cb0ac18aa1",
+      "bytes": 12606,
+      "lines": 123
     },
     {
       "id": "L51",
       "name": "微游戏快闪",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L51_微游戏快闪.md",
-      "sha256": "1a0c45a465a522bf7e8cc7a1fecfce78bcca60cb16bce42ff7f55d2e717641ec",
-      "bytes": 18997,
-      "lines": 260
+      "sha256": "e3132789e9af0e7a93976437f5636c47ef3f2adef4a32750014dc0df1a8bb32e",
+      "bytes": 12857,
+      "lines": 134
     },
     {
       "id": "L52",
       "name": "综艺节奏扁平",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L52_综艺节奏扁平.md",
-      "sha256": "382d83ee048a793d02ecb6eb00016919b27974a5a2cf55a0ae6c3a99888aca5e",
-      "bytes": 17484,
-      "lines": 231
+      "sha256": "cffa6c40cb6e0b30cf27a35722a7d82dc8da62ccdd0d86b6c1e14347b1b84a24",
+      "bytes": 12770,
+      "lines": 130
     },
     {
       "id": "L53",
       "name": "1920s 默片",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L53_1920s 默片.md",
-      "sha256": "d13d2bb5d83a2734ec922ea86f68b617619346db36a05330ed7e887f078efbf4",
-      "bytes": 18908,
-      "lines": 260
+      "sha256": "54fc76c4a514c3e782bbfd140f0ed0592dddfd9d666be0a1d3ff1a365a003b3e",
+      "bytes": 11876,
+      "lines": 121
     },
     {
       "id": "L54",
       "name": "后室 · 新怪谈",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L54_后室 · 新怪谈.md",
-      "sha256": "3817fb46edbcd9696b60eeadebce66f9dea9fa63533d38109288c0110cfb0bc2",
-      "bytes": 18984,
-      "lines": 250
+      "sha256": "6f2b37c89febe1e7b9ce127ad3d73cc00c9fcc7ccdb34a9a654e228ff60439d9",
+      "bytes": 12943,
+      "lines": 137
     },
     {
       "id": "L55",
       "name": "积木玩具",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L55_积木玩具.md",
-      "sha256": "ce593ddc7fd8743b975957f84b0cb7493c165537a20dd5d91fd1499ec1677424",
-      "bytes": 18400,
-      "lines": 230
+      "sha256": "ca7b15025adb4bbb87342d91daff588adc15dee407f5cb7aa92daab37e0a63fd",
+      "bytes": 12830,
+      "lines": 126
     },
     {
       "id": "L56",
       "name": "纸片立体书",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L56_纸片立体书.md",
-      "sha256": "fdb871256c5d0ef15e6161912f14a1967206b1e5813acca2cc5eaf447bf2290b",
-      "bytes": 18705,
-      "lines": 257
+      "sha256": "47f289b163cde4bd87a5ebb8d8b093030cd33e76153d3c0aec00167c5f58cf59",
+      "bytes": 12387,
+      "lines": 131
     },
     {
       "id": "L57",
       "name": "移轴微缩",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L57_移轴微缩.md",
-      "sha256": "e28e06a4fe0675898af5397db24a1983de00ce9c7a6b15eb903214da4c75930f",
-      "bytes": 17211,
-      "lines": 202
+      "sha256": "aed22259d63dd2599c2bf740c105ac2920f6dc58ec857888cafe451abeec1d87",
+      "bytes": 12337,
+      "lines": 119
     },
     {
       "id": "L58",
       "name": "低多边形等距",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L58_低多边形等距.md",
-      "sha256": "fdfc96c808125d595a560cae655d88376fa1a24f07d6f6db666e5413e1a95c8e",
-      "bytes": 19181,
-      "lines": 237
+      "sha256": "ec08b9d3a3b4badc2315d6b81cc1b6dee554dff07e699e1f4087bc92c295dee6",
+      "bytes": 12613,
+      "lines": 124
     },
     {
       "id": "L59",
       "name": "玻璃质感产品",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L59_玻璃质感产品.md",
-      "sha256": "3a066221a8f332e99121bc01c95deeebc2c480d871e6886d1907e1e191b47c88",
-      "bytes": 17585,
-      "lines": 227
+      "sha256": "31c7436068be392900e66f08cd828ab823761070b074af4f2f3dee0d60cf2cd6",
+      "bytes": 12458,
+      "lines": 122
     },
     {
       "id": "L5",
       "name": "视觉调查",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L5_视觉调查.md",
-      "sha256": "093a6cbe2d9b4ac70ba769f17f03c898cf76e1235029e68d168db568eddc8e94",
-      "bytes": 27359,
-      "lines": 300
+      "sha256": "b5eb77a8bcb0a2f6d810281504953b60866ec66be0abf151c3c1b6fd8dccbff0",
+      "bytes": 19345,
+      "lines": 152
     },
     {
       "id": "L6",
       "name": "构成主义蒙太奇",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L6_构成主义蒙太奇.md",
-      "sha256": "7f2cc942f6fcaee6ee9ac8b58df3c1ce16ecf116d2fb9e7dc03322827652e22b",
-      "bytes": 24589,
-      "lines": 254
+      "sha256": "491d7052053c389ebd26ccf238dbc6b16d849e371d0c8d0cc65e3ca4630c7a96",
+      "bytes": 20430,
+      "lines": 163
     },
     {
       "id": "L7",
       "name": "体育战术板",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L7_体育战术板.md",
-      "sha256": "569cdaa493a3bc44ab7afd511d67061d6ea2e0c8d488df766c36e59d9532f5f5",
-      "bytes": 27062,
-      "lines": 329
+      "sha256": "a9640af15e212770e4dcfa2e2dc5807fe980e066fa0f218bd6c076c26d68269b",
+      "bytes": 17272,
+      "lines": 149
     },
     {
       "id": "L8",
       "name": "电视新闻包装",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L8_电视新闻包装.md",
-      "sha256": "6d161523de56713a12b800e02f487bdb7943b50ed97948c3e20626e9ad651517",
-      "bytes": 30264,
-      "lines": 343
+      "sha256": "293aadd184d62f33e393b34aebe8b19d919d22d181326eb89d7ea25777492cc4",
+      "bytes": 20877,
+      "lines": 170
     },
     {
       "id": "L9",
       "name": "卫星地图简报",
       "kind": "prompt",
       "path": "风格提示词/L_Lemo-Opuscar/L9_卫星地图简报.md",
-      "sha256": "17f3c31834a75831b28126d57536ce6ea1cd77c0697da98f82d8bb1d2967f166",
-      "bytes": 20352,
-      "lines": 263
+      "sha256": "3d3ff488c4f6ff1a8fec52903ca864b2e8f1c29bac85696a964a1ed922e5c3dc",
+      "bytes": 13477,
+      "lines": 128
     },
     {
       "id": "M10",
       "name": "把一个抽象概念、一种情绪做成画面",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M10_把一个抽象概念、一种情绪做成画面.md",
-      "sha256": "8f3e91cd7c4251e5d93320aa187bd0717b9ebab8ab0bd5b7e8a6bb6056fbf9a9",
-      "bytes": 15764,
-      "lines": 278
+      "sha256": "e201fd11f02310ab0667e7e9a873ac24c85782222b8cad4a036220d83277c752",
+      "bytes": 660,
+      "lines": 15
     },
     {
       "id": "M11",
       "name": "人生循环",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M11_人生循环.md",
-      "sha256": "218dcca49f5e713ff5ac714f367bcc51d66f0a51f81cfa694f4cdd4f978d8938",
-      "bytes": 16770,
-      "lines": 238
+      "sha256": "e5cb6eb6ab057faadaadbd98c095bd237465ef88aca0b4b265b2e50c80b55c85",
+      "bytes": 479,
+      "lines": 15
     },
     {
       "id": "M12",
       "name": "剪纸皮影",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M12_剪纸皮影.md",
-      "sha256": "514a7c84b0bc9cb30b1999022c90b2c752641daef7761f754269ba4f571cd5bd",
-      "bytes": 12104,
-      "lines": 228
+      "sha256": "806c3befe21dde1d0b90478eeaf94b234368d55ceb9b5e59f5fbac0309dfdc6d",
+      "bytes": 569,
+      "lines": 15
     },
     {
       "id": "M13",
       "name": "手绘定格，第一人称",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M13_手绘定格，第一人称.md",
-      "sha256": "7b4588367166fc09d67af56f978c3c84315dbedffe81c141a70cb570c78565d0",
-      "bytes": 13607,
-      "lines": 235
+      "sha256": "d6e8df592b7e940bd6f274260f6634169966dc5a08fb1d46a631dc049bc18786",
+      "bytes": 528,
+      "lines": 15
     },
     {
       "id": "M14",
       "name": "纪录片访谈体",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M14_纪录片访谈体.md",
-      "sha256": "d6e4407363405fe7027dc1a06066c331ca504e40c376a230f2206eb51609fc07",
-      "bytes": 4631,
-      "lines": 81
+      "sha256": "2670f8abcf0b66c7e0259725bd780cc3d677e9a75d9a6097c78ce5cdcff09b98",
+      "bytes": 993,
+      "lines": 11
     },
     {
       "id": "M15",
       "name": "翻书绘本体",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M15_翻书绘本体.md",
-      "sha256": "f1a99316305ccd3b5c6dce6440f6f334160a404687bc7935b3450e0c0e462709",
-      "bytes": 5048,
-      "lines": 92
+      "sha256": "505fa93470108beaa54e9555fe523862cd2c3cc733c6c9fca83836d9fc31740d",
+      "bytes": 926,
+      "lines": 11
     },
     {
       "id": "M16",
       "name": "双人对话体",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M16_双人对话体.md",
-      "sha256": "0d7ad6d82f548f4990a86a1afc68dc798628739b5f92e824bd05a87b7c9633b4",
-      "bytes": 4012,
-      "lines": 67
+      "sha256": "1f50ea2598dc9d2282282f1fc6e59ed6c972843e51be81163b0fc3c58386ecec",
+      "bytes": 872,
+      "lines": 11
     },
     {
       "id": "M17",
       "name": "预告片式快剪",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M17_预告片式快剪.md",
-      "sha256": "8f0f4ca5068a6da80c145dc95fbe0510f205531e4fc53a9faf4b9b9490ee9704",
-      "bytes": 3748,
-      "lines": 65
+      "sha256": "0bcdaa538c841f3da8a57e2e9b38148c553761147e8266da39e7ea3476cfbdfc",
+      "bytes": 914,
+      "lines": 11
     },
     {
       "id": "M18",
       "name": "数学·科学讲解（3Blue1Brown 那种）",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M18_数学·科学讲解（3Blue1Brown 那种）.md",
-      "sha256": "759476822032a2d451d26d5b24c5e8d7071b99aa79a3e8a4d03b4271e059ac7d",
-      "bytes": 16640,
-      "lines": 290
+      "sha256": "daed0e04e775d366d8420c0d9dc5419f48904cf0c507d44086c593e1c6034561",
+      "bytes": 543,
+      "lines": 19
     },
     {
       "id": "M19",
       "name": "零基础科普",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M19_零基础科普.md",
-      "sha256": "25bd76a9382038e9e8fc981a726734e3961f6d6021bc6db7dfa014d6e05279fb",
-      "bytes": 18166,
-      "lines": 298
+      "sha256": "fb9bcb3db13e77a857e22cb2f3815d4710dd8da4292d95cdb0336ebee5a30b20",
+      "bytes": 741,
+      "lines": 15
     },
     {
       "id": "M1",
       "name": "白板手绘讲解",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M1_白板手绘讲解.md",
-      "sha256": "2ec92f43ef80baa2a0c3a4d85f3cfa1fccf4bc1b915cd2018e6fb9f05e153eeb",
-      "bytes": 13099,
-      "lines": 315
+      "sha256": "9c3b9b8f54c5daa7e32d5d54d857880e5c05621a566e73a27d8db4063bfbe965",
+      "bytes": 3577,
+      "lines": 54
     },
     {
       "id": "M20",
       "name": "时间线·历史",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M20_时间线·历史.md",
-      "sha256": "8c2199d7930eb03d7dd1400989ae925de54070e00a6ba738c0acadf01a81c46e",
-      "bytes": 12559,
-      "lines": 225
+      "sha256": "b7351cf4eed4f197b1d8c52e82f97c322e2eed7e0debbf19b1ea3b0a0d16d3a0",
+      "bytes": 701,
+      "lines": 15
     },
     {
       "id": "M21",
       "name": "原理拆解（它是怎么工作的）",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M21_原理拆解（它是怎么工作的）.md",
-      "sha256": "5271106ba89f31569ff680c4f65610c01c89351e280416c1b0d04551728976ad",
-      "bytes": 17791,
-      "lines": 259
+      "sha256": "c0ea294487eb7c35a1c4345807a0344e573e8f6771920e59ffac810952d9e78a",
+      "bytes": 764,
+      "lines": 15
     },
     {
       "id": "M22",
       "name": "配方式步骤",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M22_配方式步骤.md",
-      "sha256": "a8cc83ae253204717b6619b609753dcafa06617be95e641ca8266cf8b30a92dd",
-      "bytes": 13110,
-      "lines": 247
+      "sha256": "834f97b8b3cc81ddcedecb6c137fc5914bc69e146eb137dc5322adc5e65b6c77",
+      "bytes": 592,
+      "lines": 15
     },
     {
       "id": "M23",
       "name": "五幕讲解（万能讲解模板）",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M23_五幕讲解（万能讲解模板）.md",
-      "sha256": "eecc89f60bfe0b0c63f08caaec719a5db37ce8ca2750ab6f17d80f7bfe316219",
-      "bytes": 9419,
-      "lines": 154
+      "sha256": "b64e0a077c12b8e0f41c7110cc8161a6484251972c5656634b4ec346691a9ea2",
+      "bytes": 625,
+      "lines": 15
     },
     {
       "id": "M24",
       "name": "四段式发布片",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M24_四段式发布片.md",
-      "sha256": "42efda65dbb05b03d0b49d9d007b6759b72e975e21e8646cefd4332aa1fd752f",
-      "bytes": 16396,
-      "lines": 259
+      "sha256": "e5ec737ef07d7b590ff82f2cea35a0310274ea8413f8f521e0c4bb324d20ccb7",
+      "bytes": 830,
+      "lines": 15
     },
     {
       "id": "M25",
       "name": "歌词卡点",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M25_歌词卡点.md",
-      "sha256": "af5b00bcb0816041998c908af9074c291c1cd96b82f6493a7eb17a37fddd13bc",
-      "bytes": 3309,
-      "lines": 78
+      "sha256": "1a241c8929645d51fd1b9dc3761da5addf1671ad91dcc811083c5c0b43259db7",
+      "bytes": 414,
+      "lines": 15
     },
     {
       "id": "M26",
       "name": "声音驱动画面",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M26_声音驱动画面.md",
-      "sha256": "474da6e80c197fd4a2f8939b8a46e79529ba03f9f77c71490a36f8cab6c69729",
-      "bytes": 3165,
-      "lines": 66
+      "sha256": "514da164f8da62e85dc9bc99cf8c8f97355e414ab39ee4105088394c58bc455e",
+      "bytes": 896,
+      "lines": 11
     },
     {
       "id": "M27",
       "name": "无对白短片，声音讲一半",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M27_无对白短片，声音讲一半.md",
-      "sha256": "f34a51b828be1783b26a91ec87d43c02a58952781201c249b6fdfd5e4e589e14",
-      "bytes": 3317,
-      "lines": 73
+      "sha256": "db1ed34fd9461e6545520ee65ef55481703a32c5e7328cabf644cf22361c487b",
+      "bytes": 471,
+      "lines": 15
     },
     {
       "id": "M28",
       "name": "对称暖色的电影感空镜",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M28_对称暖色的电影感空镜.md",
-      "sha256": "e7da9035659145f29f06fb8082c7588147799d9b69d25f05f73154ad8d6497fa",
-      "bytes": 4107,
-      "lines": 87
+      "sha256": "c2c6b2203e936efd3c7c61f2f5d5698f2536fdaf6e8ec68a8520b0606fa15c75",
+      "bytes": 680,
+      "lines": 15
     },
     {
       "id": "M29",
       "name": "日落天空的 3D 空镜加一句话",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M29_日落天空的 3D 空镜加一句话.md",
-      "sha256": "2fab472caaec7259beb238f705c2f3a833f15733b9ece9df9e0acf0a6dd9f000",
-      "bytes": 3534,
-      "lines": 71
+      "sha256": "e48483cfeb3f351d4065d733c5190b1055e860f6cce46e5cceb72333e8b1348f",
+      "bytes": 595,
+      "lines": 15
     },
     {
       "id": "M2",
       "name": "纸感手写笔记",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M2_纸感手写笔记.md",
-      "sha256": "ea822dd84efb7a05cc18a7f62dfa41892aa02050d35e10c5350be2e07ce37dd5",
-      "bytes": 11660,
-      "lines": 231
+      "sha256": "9b678798cf2332a24ae6367ade6cf70bc46243f83e1a6000ac47a7f74f486ff0",
+      "bytes": 893,
+      "lines": 15
     },
     {
       "id": "M30",
       "name": "东方意境",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M30_东方意境.md",
-      "sha256": "5f4be81423de88e2efe3237f81fa2ad83eb644f4b1d0e51d1e61e24d395b66f6",
-      "bytes": 4757,
-      "lines": 87
+      "sha256": "720478be2e9342039ae2ed5707a42162a916b1dcf1a8e33a52541475ccfb4e37",
+      "bytes": 590,
+      "lines": 15
     },
     {
       "id": "M31",
       "name": "粘土定格 MV",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M31_粘土定格 MV.md",
-      "sha256": "85954e5376ceb9df7cdbf3bf3153d40bbdd864661a33e8201e07b0fcbc0309b5",
-      "bytes": 3864,
-      "lines": 73
+      "sha256": "968d6c57323a534db911595d46b02d81b68e070f11eb0f3ce60d602786b51844",
+      "bytes": 529,
+      "lines": 15
     },
     {
       "id": "M32",
       "name": "竖屏快节奏 POV",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M32_竖屏快节奏 POV.md",
-      "sha256": "dde1c12acf53d3fec304bfec86d8997bd9acf9068dba8cddac7fafe1550a669b",
-      "bytes": 5349,
-      "lines": 88
+      "sha256": "d925fabe93d800eaf176cb81c64ba16d818fb3601a7290bcfc76874174795747",
+      "bytes": 470,
+      "lines": 15
     },
     {
       "id": "M33",
       "name": "从一个点拉远到宇宙",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M33_从一个点拉远到宇宙.md",
-      "sha256": "41ca1d9d116e86b9d9ec164c748e1af96d50527aa38f2a4d69c380480d2e6a83",
-      "bytes": 4501,
-      "lines": 92
+      "sha256": "92019d4eeacb1de60449615866128e179cc47e525ccb557bfb1c6e95166c6e57",
+      "bytes": 645,
+      "lines": 15
     },
     {
       "id": "M34",
       "name": "新闻快讯盘点",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M34_新闻快讯盘点.md",
-      "sha256": "d0525754dfc228cb7b5139c0a45c7f74043b44a71727e2db9bf90ccc2be3d7ea",
-      "bytes": 4570,
-      "lines": 91
+      "sha256": "4de2d4e279d17a168425c21a098df055c61c3860c075581aed306a36af8cfaf8",
+      "bytes": 545,
+      "lines": 15
     },
     {
       "id": "M35",
       "name": "数据可视化动效",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M35_数据可视化动效.md",
-      "sha256": "5d7ea61cce179e614f87d9be1c748f6452175900c08c64abdbb6c1cfc6c1070c",
-      "bytes": 6241,
-      "lines": 101
+      "sha256": "8e440f3b79fda88fcf7028d8bde5a0a966c747fd202d111756df85cf9b78d6ac",
+      "bytes": 877,
+      "lines": 11
     },
     {
       "id": "M36",
       "name": "破框",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M36_破框.md",
-      "sha256": "fa3f4921069102e32348f6aa6e7f845696fd748212460240ae04cd457fe7313b",
-      "bytes": 3619,
-      "lines": 75
+      "sha256": "852dc384a0b10366b86787e89decd814c1fe5a61617670041e6f00b846c09e14",
+      "bytes": 406,
+      "lines": 15
     },
     {
       "id": "M37",
       "name": "Logo 慢慢拼出来（片头片尾）",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M37_Logo 慢慢拼出来（片头片尾）.md",
-      "sha256": "cbe6a0e21ccad706588722c1b24a54bd80e21b4d590c2cefa0ccd6181a63b364",
-      "bytes": 3220,
-      "lines": 78
+      "sha256": "75fc9e50f5820f10413da2e6aec22567e2d730babfe9fcbf2d203f86f4aad969",
+      "bytes": 435,
+      "lines": 15
     },
     {
       "id": "M38",
       "name": "一个形状变到底",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M38_一个形状变到底.md",
-      "sha256": "89d1cf1799def30b2a168913cea80eb2e617a7eb5eff78ef6120b9dd3d6a4a3b",
-      "bytes": 4797,
-      "lines": 86
+      "sha256": "00190e03f389d7cda397381ced8de52b59b671aa72470087d0b75aee2ed36969",
+      "bytes": 789,
+      "lines": 15
     },
     {
       "id": "M39",
       "name": "戏剧舞台体",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M39_戏剧舞台体.md",
-      "sha256": "b23d1caf57565e438ac4f8dddc9220ba248745855f61bb3ced666fa386f8337e",
-      "bytes": 4788,
-      "lines": 90
+      "sha256": "03cba0acd79e60d2a76aec3be96e50d883cac041546dec79cb3791e1713532b2",
+      "bytes": 875,
+      "lines": 11
     },
     {
       "id": "M3",
       "name": "文字建筑（口播金句专用）",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M3_文字建筑（口播金句专用）.md",
-      "sha256": "dd88b107c03c87ce1a42e82868918e3cf7b809e9c073125e4f93e936aead6be5",
-      "bytes": 16654,
-      "lines": 313
+      "sha256": "138477fd3d04c7d04de7818f87affc23c8f51ac2177013931096f18c8f80b924",
+      "bytes": 1075,
+      "lines": 15
     },
     {
       "id": "M40",
       "name": "产品开箱展示",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M40_产品开箱展示.md",
-      "sha256": "f881b9433fb64770e1ebb2129c392b8690f57bf038a92c1b6b43701cc796e85b",
-      "bytes": 4413,
-      "lines": 84
+      "sha256": "0cb193025b5abcf4bbb59a0c4ac16b61f5e3311a2d66f57456c93c4243a8d8cd",
+      "bytes": 843,
+      "lines": 11
     },
     {
       "id": "M4",
       "name": "一个元素串全片",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M4_一个元素串全片.md",
-      "sha256": "f7e99b4da20d38144d9fe311a5b755447b41d144efa5f2bcbb2ce245b30754b9",
-      "bytes": 20692,
-      "lines": 412
+      "sha256": "0cae463a6395ade013f41f3a1bd4023ae19a060d43dea359e1c77797f64899c7",
+      "bytes": 963,
+      "lines": 15
     },
     {
       "id": "M5",
       "name": "一镜到底",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M5_一镜到底.md",
-      "sha256": "b8069e0b28db0117513178d70adc7728c3a30f1ec41c395aec451460df9e02ab",
-      "bytes": 28984,
-      "lines": 604
+      "sha256": "c6126639d5937e801888fcdffc223ed4e0d42da9d8b2fa322d09f742415a970d",
+      "bytes": 844,
+      "lines": 15
     },
     {
       "id": "M6",
       "name": "苹果发布会风",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M6_苹果发布会风.md",
-      "sha256": "8c8c7b293124586c43f02601fd5280b4ac7f57c25148eac1484c952f909556cb",
-      "bytes": 24705,
-      "lines": 448
+      "sha256": "c7052b15d6a9f166bd7fa5d1bda9ce88eaa4993120df75d81f0a12f3930adb9f",
+      "bytes": 626,
+      "lines": 15
     },
     {
       "id": "M7",
       "name": "极简卡点",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M7_极简卡点.md",
-      "sha256": "730c2e1e7d57a44e12587e9740c5f6ec0f98a67bf74e2a430d993b1d8995a44a",
-      "bytes": 19114,
-      "lines": 379
+      "sha256": "1e08c4505e7ab6a0240eae0e6b7ad2e2f7727f3f6e7f0811769b0171787645eb",
+      "bytes": 856,
+      "lines": 15
     },
     {
       "id": "M8",
       "name": "口播 + 逐字字幕",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M8_口播 + 逐字字幕.md",
-      "sha256": "ba6bac128f4c9769d922da453849fe2a13e55d29f2d49ca7167c0c8f356f2ed1",
-      "bytes": 21336,
-      "lines": 392
+      "sha256": "8b63d18e6769a22f92becd5067d7024c8f13858e31f0d23b3007386a62eb89aa",
+      "bytes": 1004,
+      "lines": 15
     },
     {
       "id": "M9",
       "name": "情绪弧线：混乱、掌控、清晰",
       "kind": "prompt",
       "path": "风格提示词/M_动态风格/M9_情绪弧线：混乱、掌控、清晰.md",
-      "sha256": "deaf375c601b5d4a548678ea6561e4896aacc2c560f2bf28808db37d593c4081",
-      "bytes": 17921,
-      "lines": 297
+      "sha256": "2d485778106e5388cc5e438f93f464a25ca9483417dbf2a60f5e6fc22a0915c2",
+      "bytes": 888,
+      "lines": 15
     },
     {
       "id": "O10",
@@ -2942,135 +2942,135 @@
       "name": "木版画",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z10_木版画.md",
-      "sha256": "a908a85fef24a6a302419febed45dbb1c76901ea49c5b3b42e05294b139364d0",
-      "bytes": 2546,
-      "lines": 44
+      "sha256": "221c125b8450bff173ddf42d8a5db8d729bfe1324cd18602ffda98c3f9404773",
+      "bytes": 171,
+      "lines": 8
     },
     {
       "id": "Z11",
       "name": "京剧脸谱",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z11_京剧脸谱.md",
-      "sha256": "dce85eb7b397e3c234e3ab1da4777fdd0051f01b5989dc2a7e932a73f403fb60",
-      "bytes": 2874,
-      "lines": 49
+      "sha256": "af489a9ba872a26adaf56d6dca0af0c6288e653ee9729af63997e4778a79e92d",
+      "bytes": 190,
+      "lines": 8
     },
     {
       "id": "Z12",
       "name": "书法",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z12_书法.md",
-      "sha256": "fcac1e3057d1245f6e8ee214ad6f07131f90eefe469c1c0adeeb33929e776113",
-      "bytes": 2701,
-      "lines": 57
+      "sha256": "7ed601b7cd94bd8b12dc58b9e2818cf34a6bb7a98b5fdeaac54f6bdd5d1cccec",
+      "bytes": 206,
+      "lines": 8
     },
     {
       "id": "Z13",
       "name": "水墨漫画",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z13_水墨漫画.md",
-      "sha256": "ce8197793567da578083976dd565e4d892eca8328a1a6d5f76b26908585be5e7",
-      "bytes": 2581,
-      "lines": 53
+      "sha256": "aae45700b58b6e77d2bc7d17484bff3bb44dbbd733fabe0a4ae14296d38c3295",
+      "bytes": 204,
+      "lines": 8
     },
     {
       "id": "Z14",
       "name": "彩铅手绘",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z14_彩铅手绘.md",
-      "sha256": "de95124e6d4d1c181ebc7940a5cc79d432f80e1eb3d56623d4915c7bfb2a3c43",
-      "bytes": 3257,
-      "lines": 57
+      "sha256": "69dca6c7841a0c605ff424e07316a58b14efdc5daf6899806844fcec7b388cd7",
+      "bytes": 220,
+      "lines": 8
     },
     {
       "id": "Z15",
       "name": "温暖水彩科普卡",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z15_温暖水彩科普卡.md",
-      "sha256": "9ba0a1107e4ffdd5320da1c0f4553b7b7d28b28390957ebf9beeaec8009da0b3",
-      "bytes": 14575,
-      "lines": 325
+      "sha256": "66b88cd9007f087d5a77365f689463d3ef452189681092983ca01004e4903f77",
+      "bytes": 325,
+      "lines": 8
     },
     {
       "id": "Z1",
       "name": "水墨",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z1_水墨.md",
-      "sha256": "91130d36e3959ebab286c092ba64887d51bd14cdaf6d1c2da1878ec9b60b3c6e",
-      "bytes": 2524,
-      "lines": 43
+      "sha256": "c68629e044322080de60c127a780e8d8a25b6abbcd0a235345520b77459831f1",
+      "bytes": 203,
+      "lines": 8
     },
     {
       "id": "Z2",
       "name": "工笔",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z2_工笔.md",
-      "sha256": "8e96b12fc5945cb573fc6fda86614c7c3736d8e5a1cc1f01df4b916a83fb37f2",
-      "bytes": 2638,
-      "lines": 48
+      "sha256": "b230995799a6728e6d7698b6a85f20ebdb024beecccd9349af7239bb972747b7",
+      "bytes": 211,
+      "lines": 8
     },
     {
       "id": "Z3",
       "name": "写意",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z3_写意.md",
-      "sha256": "d39680441c5870145f7bfda89f2fffa3444693a4d1daec24dea63ceb0148a27c",
-      "bytes": 2387,
-      "lines": 40
+      "sha256": "483bf8ef8b2fddd169f0bdb14def8faf25f9e37945a7361b179493b3db5bfbb7",
+      "bytes": 201,
+      "lines": 8
     },
     {
       "id": "Z4",
       "name": "山水",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z4_山水.md",
-      "sha256": "c0b60d4f142c8b18e41afba21a43b7f11619c5908aee184743ce6685ca5212f3",
-      "bytes": 2653,
-      "lines": 54
+      "sha256": "015d2f1d4cd1216b248cae29dbbb755d86b82f127233b1e6a2c9d637c232633d",
+      "bytes": 217,
+      "lines": 8
     },
     {
       "id": "Z5",
       "name": "剪纸",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z5_剪纸.md",
-      "sha256": "cf3546f8875daa0ec18266fd52b115403a21cba601c49a337b62d26f1ba66667",
-      "bytes": 6897,
-      "lines": 117
+      "sha256": "fc73b263bac6473bc07b0da40347ac38c53dd35cbde67fa2c1c84223211a6789",
+      "bytes": 4756,
+      "lines": 76
     },
     {
       "id": "Z6",
       "name": "年画",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z6_年画.md",
-      "sha256": "1287e9849483e2ac5da66f5d68f0e45a6482ffc4a4ce9b9c380d0ad4337f95de",
-      "bytes": 2735,
-      "lines": 44
+      "sha256": "39d2a4aba74bb3abf1de792661e9157f17505d8db01cdd8a5750f6b437ba8a96",
+      "bytes": 197,
+      "lines": 8
     },
     {
       "id": "Z7",
       "name": "皮影",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z7_皮影.md",
-      "sha256": "c098a8d90fe7e2387281ee31a718ca72881c8bd46a844ab1e1e0b25b83fab41d",
-      "bytes": 2547,
-      "lines": 40
+      "sha256": "4337ed3d97133c9e5d133c3f1c16aeecb0c0472c71c4dbc70547a4ed5e36dd0d",
+      "bytes": 253,
+      "lines": 8
     },
     {
       "id": "Z8",
       "name": "敦煌",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z8_敦煌.md",
-      "sha256": "4ee462901e9d9bf1b0dfcda21eaa2136f4fb2e03b6cde7a180d8e29ba12fcb96",
-      "bytes": 2412,
-      "lines": 47
+      "sha256": "db482af36f29bbe820ac52066949a1e7804ab242a897f29b1d736da14a161eb9",
+      "bytes": 189,
+      "lines": 8
     },
     {
       "id": "Z9",
       "name": "青花",
       "kind": "prompt",
       "path": "风格提示词/Z_中国风/Z9_青花.md",
-      "sha256": "17fd6c282fa2b79bd20e4d744d98d9d91edbe1700214abab508c30c393770f29",
-      "bytes": 3113,
-      "lines": 61
+      "sha256": "b12952febf66a08c0dc426097b8d312cd5e4411bc2375ee5933e1055cc919cd9",
+      "bytes": 197,
+      "lines": 8
     },
     {
       "id": "B6",

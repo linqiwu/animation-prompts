@@ -1,4 +1,8 @@
 {
-  "note": "本机已配置：指向同目录/工作区的 code-animation-prompts 341 风格库根（其下有 风格提示词/ 与 示例/）。解析顺序：--root > FY_STYLE_LIBRARY_ROOT > 本文件 root。",
-  "root": "E:/Code3D/skills/code-animation-prompts/assets/library"
+  "note": "库根候选，按顺序取第一个真实存在（含 风格提示词/）的路径；库只读，脚本只写技能目录里的 adapters/style-index.json。这份 config 会随技能在两台机器之间同步，所以别只写一台机器的绝对路径：第 1 条是 Windows 仓库里的库，第 2 条是云电脑上的库，第 3 条是技能旁的相对路径。",
+  "roots": [
+    "E:/animation-prompts/skills/code-animation-prompts/assets/library",
+    "/home/user/.doubao/agent_mode/workspace/.user_skills/code-animation-prompts/assets/library",
+    "../code-animation-prompts/assets/library"
+  ]
 }

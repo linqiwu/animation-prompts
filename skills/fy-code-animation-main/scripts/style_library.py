@@ -7,8 +7,9 @@ name matches above 长什么样/适合/关键词 metadata above body text, degra
 to bigrams when nothing matches, and spreads hits across categories so one folder cannot
 fill the whole page.
 
-Library root resolution: --root, then env FY_STYLE_LIBRARY_ROOT, then "root" in
-adapters/style-library.config.json (relative paths are resolved against the skill root).
+Library root resolution: --root, then env FY_STYLE_LIBRARY_ROOT, then "root"/"roots" in
+adapters/style-library.config.json (relative paths are resolved against the skill root;
+多个候选时取第一个真的存在 风格提示词/ 的那条，因为这份 config 会跨机器同步）。
 The library is never written: build writes only the index under the skill root.
 Index defaults to adapters/style-index.json under the skill root.
 """
@@ -32,18 +33,41 @@ SPLIT = re.compile(r'[\s,，、;；/|()（）\-–—]+')
 WEIGHTS = {'name':8,'meta':4,'body':1}
 
 
+def config_root_candidates(cfg):
+    """config 里可以写 root（字符串或数组）和 roots（数组），按顺序当成候选。"""
+    raw = []
+    root = cfg.get('root')
+    if isinstance(root, str) and root.strip(): raw.append(root)
+    elif isinstance(root, list): raw.extend([v for v in root if isinstance(v, str) and v.strip()])
+    for v in cfg.get('roots') or []:
+        if isinstance(v, str) and v.strip(): raw.append(v)
+    out = []
+    for i, r in enumerate(raw, 1):
+        p = Path(r)
+        if not p.is_absolute(): p = SKILL_ROOT/p
+        out.append((str(p), 'config:%s#%d' % (CONFIG_FILE.name, i)))
+    return out
+
 def resolve_root(cli_root):
+    """--root > FY_STYLE_LIBRARY_ROOT > config 候选列表里第一个真实存在的库。
+
+    config 由客户端在两台机器之间同步，写死某一台机器的绝对路径会顶坏另一台；
+    所以 config 里可以列多个候选（本机仓库路径、云电脑路径、技能旁的相对路径），
+    各机自动命中自己那一条。
+    """
     if cli_root: return cli_root, 'cli'
     env = os.environ.get('FY_STYLE_LIBRARY_ROOT')
     if env: return env, 'env:FY_STYLE_LIBRARY_ROOT'
+    candidates = []
     if CONFIG_FILE.is_file():
-        cfg = json.loads(CONFIG_FILE.read_text(encoding='utf-8-sig'))
-        root = cfg.get('root')
-        if root:
-            p = Path(root)
-            if not p.is_absolute(): p = SKILL_ROOT/p
-            return str(p), 'config:'+CONFIG_FILE.name
-    raise ValueError('MISSING_LIBRARY_ROOT: pass --root, set FY_STYLE_LIBRARY_ROOT, or set "root" in '+str(CONFIG_FILE))
+        try:
+            candidates = config_root_candidates(json.loads(CONFIG_FILE.read_text(encoding='utf-8-sig')))
+        except Exception:
+            candidates = []
+    for path, source in candidates:
+        if (Path(path)/'风格提示词').is_dir(): return path, source
+    if candidates: return candidates[0]
+    raise ValueError('MISSING_LIBRARY_ROOT: pass --root, set FY_STYLE_LIBRARY_ROOT, or set "root"/"roots" in '+str(CONFIG_FILE))
 
 def category_of(row):
     parts = row['path'].split('/')

@@ -8,11 +8,11 @@
 
 1. 命令行 `--root <目录>`；
 2. 环境变量 `FY_STYLE_LIBRARY_ROOT`；
-3. [`style-library.config.json`](style-library.config.json) 里的 `root`。包里这项默认留空，因为每个人把库放在哪里不同：第一次用时让用户给路径，写进这里、设环境变量、或每次传 `--root` 都行。
+3. [`style-library.config.json`](style-library.config.json) 里的 `root` 或 `roots`。这里可以写多个候选（Windows 仓库路径、云电脑路径、技能旁的相对路径），脚本按顺序取第一个真的存在 `风格提示词/` 的那条。因为这份 config 会随技能在两台机器之间同步，只写一台机器的绝对路径会把另一台顶坏——多候选就是为这种情况准备的。
 
 找不到时报 `MISSING_LIBRARY_ROOT` 或 `LIBRARY_ROOT_NOT_FOUND`，不会悄悄换成别的库。`--index` 默认是 `adapters/style-index.json`。
 
-**库是只读的。** 所有脚本只读库里的 `.md`，不写、不改、不生成临时文件；索引始终写到技能目录的 `adapters/style-index.json`。所以想重建索引、换库、比对 SHA，都不会在库里留下任何东西。库根按机器各写各的：同一份技能在本地和云电脑指向各自的库路径。
+**库是只读的。** 所有脚本只读库里的 `.md`，不写、不改、不生成临时文件；索引始终写到技能目录的 `adapters/style-index.json`。所以想重建索引、换库、比对 SHA，都不会在库里留下任何东西。库根用多候选写在同一份 config 里，本地与云电脑各自命中自己那条；两台机器的库内容保持一致，索引才能共用。
 
 随包的 `style-index.json` 是快照。如果 `get` 报 `STYLE_VERSION_CHANGED` 或 `MISSING_STYLE_FILE`，说明索引不是用你这份库建的：用 `build --root <库根>` 重建一次即可，索引只记相对路径和 SHA，不复制原文。
 
