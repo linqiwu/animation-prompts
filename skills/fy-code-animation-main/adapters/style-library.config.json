@@ -1,0 +1,4 @@
+{
+  "note": "本机已配置：指向同目录/工作区的 code-animation-prompts 341 风格库根（其下有 风格提示词/ 与 示例/）。解析顺序：--root > FY_STYLE_LIBRARY_ROOT > 本文件 root。",
+  "root": "E:/Code3D/skills/code-animation-prompts/assets/library"
+}

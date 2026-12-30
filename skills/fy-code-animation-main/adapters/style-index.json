@@ -1,0 +1,3096 @@
+{
+  "schema_version": 1,
+  "library_version": "35c9f66ffa3ffd8ee2ac374542460834afe9ad247e89c89ae62a5ae43758e90f",
+  "prompt_count": 341,
+  "entries": [
+    {
+      "id": "A1",
+      "name": "字雨",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/A1_字雨.md",
+      "sha256": "123981cfe82263faf3e6688cb77907a105d9117e9efe9e37df088ccf1c45d204",
+      "bytes": 1980,
+      "lines": 33
+    },
+    {
+      "id": "A2",
+      "name": "光标打字",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/A2_光标打字.md",
+      "sha256": "1a37d635f87f92d2ac9e780914442899b9272f06abcf9d7b89d8b12bcfcf3947",
+      "bytes": 2044,
+      "lines": 38
+    },
+    {
+      "id": "A3",
+      "name": "大字冲击",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/A3_大字冲击.md",
+      "sha256": "7bc5897da2df9f690b3d37edd6653cdd55b32b419b73748590e885cb93c4bd87",
+      "bytes": 1848,
+      "lines": 33
+    },
+    {
+      "id": "A4",
+      "name": "字的隧道",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/A4_字的隧道.md",
+      "sha256": "9fd719ab428ad7cea740e327996a9bc2d1e82589f34cf175be2f5f10ffff3673",
+      "bytes": 1572,
+      "lines": 30
+    },
+    {
+      "id": "A5",
+      "name": "字散了再聚",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/A5_字散了再聚.md",
+      "sha256": "10f9bb992c72030f450b95aeac4d293d6203697594ad3a6e17e5ccda58b4cf8a",
+      "bytes": 2734,
+      "lines": 45
+    },
+    {
+      "id": "B1",
+      "name": "流动的丝线",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/B1_流动的丝线.md",
+      "sha256": "03379caca42239f3e0cc740751c4f33b6c8c59cfc764bcfbd419d4382bc9b091",
+      "bytes": 1595,
+      "lines": 29
+    },
+    {
+      "id": "B2",
+      "name": "萤火光尘",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/B2_萤火光尘.md",
+      "sha256": "dde0eb84f0116d3ca526b6ea5a755e5b73341ee06a9c1afebc63178d624519cd",
+      "bytes": 1714,
+      "lines": 30
+    },
+    {
+      "id": "B3",
+      "name": "粒子聚形",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/B3_粒子聚形.md",
+      "sha256": "215d1bb692a5fdee188784ec3ef3ba93da9c022ee8b9c3dcc6cc6c34d9fd8738",
+      "bytes": 10522,
+      "lines": 141
+    },
+    {
+      "id": "B4",
+      "name": "星空连线",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/B4_星空连线.md",
+      "sha256": "aa4f2929d74e2e1a2becf4b95ec44b99f0b502373c6ab346c3c0136220892c78",
+      "bytes": 2101,
+      "lines": 32
+    },
+    {
+      "id": "B5",
+      "name": "呼吸的圆",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/B5_呼吸的圆.md",
+      "sha256": "487998258b95e251e8a2cc2d75f4e46ff8cc4f9a42b4331cc68148d5e59f6a80",
+      "bytes": 1524,
+      "lines": 26
+    },
+    {
+      "id": "C1",
+      "name": "水墨晕开",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/C1_水墨晕开.md",
+      "sha256": "939277acb67e43640046bdc1e9fec40e9ad5679901adac5d01c42b86a7a4c7cf",
+      "bytes": 4610,
+      "lines": 104
+    },
+    {
+      "id": "C2",
+      "name": "一笔画",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/C2_一笔画.md",
+      "sha256": "220f17a7f5a2217a6b35ad6e27dca3cf0a7d62457c9a8cd920f83a50775848f3",
+      "bytes": 2455,
+      "lines": 40
+    },
+    {
+      "id": "C3",
+      "name": "心里的等高线",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/C3_心里的等高线.md",
+      "sha256": "50f15e7492407fb52bb829effd089851719daff264b7a09cf73a55e24e16bf34",
+      "bytes": 2481,
+      "lines": 35
+    },
+    {
+      "id": "C4",
+      "name": "涟漪",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/C4_涟漪.md",
+      "sha256": "2b2f3d57262f81e4ab795e94f608cb816854fbbd1b67ea07a8a00f6dba0d4310",
+      "bytes": 1352,
+      "lines": 26
+    },
+    {
+      "id": "D1",
+      "name": "雨窗",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/D1_雨窗.md",
+      "sha256": "278642932484446faebe786797172aa934d66f49ca380835b6d05cbcb3bda682",
+      "bytes": 2420,
+      "lines": 36
+    },
+    {
+      "id": "D2",
+      "name": "窗光与尘",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/D2_窗光与尘.md",
+      "sha256": "1b41bf9bfe07dcc1d5815c49eb8309596f635b686358940637b33cf3f299ed66",
+      "bytes": 2132,
+      "lines": 33
+    },
+    {
+      "id": "D3",
+      "name": "雪与火星",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/D3_雪与火星.md",
+      "sha256": "052d07b6a62354dca1e9044a37f8510e100785074e5f80ead2a1223a0c2d297e",
+      "bytes": 1695,
+      "lines": 25
+    },
+    {
+      "id": "D4",
+      "name": "天亮",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/D4_天亮.md",
+      "sha256": "209724b85892af656ff7e1a3467a1ec399077717a3dfab67b1df3b8754b2ec85",
+      "bytes": 2071,
+      "lines": 29
+    },
+    {
+      "id": "E1",
+      "name": "极简几何",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/E1_极简几何.md",
+      "sha256": "b8d98fd26e6a189cb6622a376330c9bc62852cc4dcc7a475b5b952c4382446f4",
+      "bytes": 1735,
+      "lines": 28
+    },
+    {
+      "id": "E2",
+      "name": "剪纸层叠",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/E2_剪纸层叠.md",
+      "sha256": "debcefc65f8e7c2bf90404b4aaf126a34f2cf63e87dc9145d3e887061fbe4cb4",
+      "bytes": 2320,
+      "lines": 31
+    },
+    {
+      "id": "E3",
+      "name": "字符画",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/E3_字符画.md",
+      "sha256": "1785dc0e8e263e6f80ab68474d97b4f2f0df2917300248b3f85e20b6c01484c8",
+      "bytes": 1550,
+      "lines": 29
+    },
+    {
+      "id": "F1",
+      "name": "图表生长",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/F1_图表生长.md",
+      "sha256": "2d6f2584aeb5ad30bc83536da4a30073df2a820472d97b5aa22e254a30b6619a",
+      "bytes": 2454,
+      "lines": 34
+    },
+    {
+      "id": "F2",
+      "name": "关系图",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/F2_关系图.md",
+      "sha256": "a652eb0e3725806f061c0a9a9cb55a2b3568a9b0d6402c359f5b8a59844812cf",
+      "bytes": 2908,
+      "lines": 37
+    },
+    {
+      "id": "F3",
+      "name": "分屏对比",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/F3_分屏对比.md",
+      "sha256": "d7ced5789c6503f17f7a723a0fd456f3a4b19e0e58e9ba0a8983e2f3512809e8",
+      "bytes": 2291,
+      "lines": 28
+    },
+    {
+      "id": "G1",
+      "name": "老胶片",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/G1_老胶片.md",
+      "sha256": "21b5f0dd092282d4c28e88cdbfc35a1aad8c78150ec554b0a155c9da074b602e",
+      "bytes": 2832,
+      "lines": 33
+    },
+    {
+      "id": "G2",
+      "name": "信号故障",
+      "kind": "prompt",
+      "path": "风格提示词/A-G_代码样片/G2_信号故障.md",
+      "sha256": "b30468ceaf41799c88d15fea2b45a848dfb1da5560f359db5717b63e3ca459bf",
+      "bytes": 1805,
+      "lines": 26
+    },
+    {
+      "id": "H10",
+      "name": "Creative Mode",
+      "kind": "prompt",
+      "path": "风格提示词/H_现成版式/H10_Creative Mode.md",
+      "sha256": "807a285d267b1fb5fbd41a44c76e55649576616ebbf0a76d4189465a48afc168",
+      "bytes": 2752,
+      "lines": 54
+    },
+    {
+      "id": "H11",
+      "name": "Daisy Days",
+      "kind": "prompt",
+      "path": "风格提示词/H_现成版式/H11_Daisy Days.md",
+      "sha256": "3b2673c4cea4ea95e38c35b88ea8679fd93d5c7591b90e0e772a7e8a6fc57993",
+      "bytes": 3364,
+      "lines": 71
+    },
+    {
+      "id": "H12",
+      "name": "Editorial Forest",
+      "kind": "prompt",
+      "path": "风格提示词/H_现成版式/H12_Editorial Forest.md",
+      "sha256": "81a7d24e39b368f055dad95197f3091d23f78b620d8ff54e9f60f6195f729b65",
+      "bytes": 2265,
+      "lines": 49
+    },
+    {
+      "id": "H1",
+      "name": "Biennale Yellow",
+      "kind": "prompt",
+      "path": "风格提示词/H_现成版式/H1_Biennale Yellow.md",
+      "sha256": "ec8d2be1453aadd39df723f5365c22c8509e10381672991e5fe40c1867301e6b",
+      "bytes": 6480,
+      "lines": 106
+    },
+    {
+      "id": "H2",
+      "name": "BlockFrame",
+      "kind": "prompt",
+      "path": "风格提示词/H_现成版式/H2_BlockFrame.md",
+      "sha256": "d23c2cf9dd78b32da7bc8c59dde40d5c557d38c78e0f6d8f6795734d958b58a7",
+      "bytes": 2615,
+      "lines": 53
+    },
+    {
+      "id": "H3",
+      "name": "Blue Professional",
+      "kind": "prompt",
+      "path": "风格提示词/H_现成版式/H3_Blue Professional.md",
+      "sha256": "4261eff10f8ad8d01aef2213b83ed0025f5ac2bd381362e9c9e1266cb4a7ccb0",
+      "bytes": 2642,
+      "lines": 53
+    },
+    {
+      "id": "H4",
+      "name": "Bold Poster",
+      "kind": "prompt",
+      "path": "风格提示词/H_现成版式/H4_Bold Poster.md",
+      "sha256": "782cbfb5ba6f3132531eff3e6f1c6f9bf999c89531a2d3e0fdd09b4d08bc553a",
+      "bytes": 2697,
+      "lines": 59
+    },
+    {
+      "id": "H5",
+      "name": "Broadside",
+      "kind": "prompt",
+      "path": "风格提示词/H_现成版式/H5_Broadside.md",
+      "sha256": "f684c49b14f0cc17ff7db3db2bb2f136ba693f057d52792784363b2a2bb91f15",
+      "bytes": 2373,
+      "lines": 53
+    },
+    {
+      "id": "H6",
+      "name": "Capsule",
+      "kind": "prompt",
+      "path": "风格提示词/H_现成版式/H6_Capsule.md",
+      "sha256": "2dafb74ab43f7915e5761e4ac64aebee05a8f935cb1ae97e2b3692a812e692e9",
+      "bytes": 2068,
+      "lines": 44
+    },
+    {
+      "id": "H7",
+      "name": "Cartesian",
+      "kind": "prompt",
+      "path": "风格提示词/H_现成版式/H7_Cartesian.md",
+      "sha256": "451a9fb9c3e6bbbaef311b2e5cb75ef229016cdefeb5388f079a531967400160",
+      "bytes": 2668,
+      "lines": 50
+    },
+    {
+      "id": "H8",
+      "name": "Cobalt Grid",
+      "kind": "prompt",
+      "path": "风格提示词/H_现成版式/H8_Cobalt Grid.md",
+      "sha256": "351a7995e90a9d44cbe30f73671455cfa93ab11d97ecfdaa0ff42d2cfee2bef0",
+      "bytes": 2311,
+      "lines": 49
+    },
+    {
+      "id": "H9",
+      "name": "Coral",
+      "kind": "prompt",
+      "path": "风格提示词/H_现成版式/H9_Coral.md",
+      "sha256": "d1104d2f66d0f58baca88ea69161bc399269f12ae6b438b6e395aeeb9a8572e3",
+      "bytes": 2218,
+      "lines": 52
+    },
+    {
+      "id": "K10",
+      "name": "粉笔黑板",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K10_粉笔黑板.md",
+      "sha256": "8bc220c0368c1bd34becb9ffc080c8f3f8d879b0638d2ee6ff50556d7e5783d1",
+      "bytes": 4357,
+      "lines": 100
+    },
+    {
+      "id": "K11",
+      "name": "手账笔记",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K11_手账笔记.md",
+      "sha256": "74e28fe1058ad9f79441cc9fda6b2c3811372540235b2029d71add170ef46886",
+      "bytes": 3291,
+      "lines": 79
+    },
+    {
+      "id": "K12",
+      "name": "报纸四格",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K12_报纸四格.md",
+      "sha256": "5ef6a536793d28a94f2a4b5bc561c47f44d7afb656f3297ad99c032a60363883",
+      "bytes": 3986,
+      "lines": 95
+    },
+    {
+      "id": "K13",
+      "name": "美漫网点",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K13_美漫网点.md",
+      "sha256": "22004e937cc428d58e766743b5d1e18808ec8f06ae557ca282664de73f22f526",
+      "bytes": 3043,
+      "lines": 69
+    },
+    {
+      "id": "K14",
+      "name": "波普",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K14_波普.md",
+      "sha256": "ea3967a5d9e0c95518dc4d275eae9a766b64b9f84886bace2a2258e48b9a5cb7",
+      "bytes": 2961,
+      "lines": 68
+    },
+    {
+      "id": "K15",
+      "name": "橡皮管 1930",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K15_橡皮管 1930.md",
+      "sha256": "c65b3f610974a90fb4fed9c3a497c0b2ee854b2f2cec2cb89e1fbf0cffbf0fcc",
+      "bytes": 4043,
+      "lines": 85
+    },
+    {
+      "id": "K16",
+      "name": "中世纪现代",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K16_中世纪现代.md",
+      "sha256": "78a31e9b4b9d3478a6a9e688891b8860ddd43e3db1761dd726fc4504214abc04",
+      "bytes": 3039,
+      "lines": 67
+    },
+    {
+      "id": "K17",
+      "name": "几何",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K17_几何.md",
+      "sha256": "59bfa27500335693b9e531696970d003cd0ff6c5939a30bb8196e8cf2e42e196",
+      "bytes": 2850,
+      "lines": 70
+    },
+    {
+      "id": "K18",
+      "name": "水彩",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K18_水彩.md",
+      "sha256": "65719cd2d290273cb80901b332e14e99bc927eabda821713fdedd65c1d6a33c1",
+      "bytes": 8961,
+      "lines": 179
+    },
+    {
+      "id": "K19",
+      "name": "厚涂",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K19_厚涂.md",
+      "sha256": "6b147d0b5a1db9ed6c56e48735a47e7e816a26ca20babe520607af15acef50ee",
+      "bytes": 3101,
+      "lines": 67
+    },
+    {
+      "id": "K1",
+      "name": "扁平矢量",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K1_扁平矢量.md",
+      "sha256": "74416dc0b542f96610b59354d3a3574316c6c511b6964dcff0375f5f60378b36",
+      "bytes": 2895,
+      "lines": 59
+    },
+    {
+      "id": "K20",
+      "name": "剪纸",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K20_剪纸.md",
+      "sha256": "3a741a497ec545c24389ae7c4ba14f19010c501fef1e2201d02597c471828301",
+      "bytes": 3128,
+      "lines": 64
+    },
+    {
+      "id": "K21",
+      "name": "手工纸艺",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K21_手工纸艺.md",
+      "sha256": "aabf0645281a864c5b50f2ea433f398bb566b4b35670ec1b2cf4ae354e450d65",
+      "bytes": 4032,
+      "lines": 94
+    },
+    {
+      "id": "K22",
+      "name": "折纸",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K22_折纸.md",
+      "sha256": "81b26e7ce69389a7f142ff31c2fd6bb3b2c070d07763e33d7a58c07b35af67dc",
+      "bytes": 2429,
+      "lines": 58
+    },
+    {
+      "id": "K23",
+      "name": "拼贴",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K23_拼贴.md",
+      "sha256": "151393b5ae1e1b94316a089363111ade10b216ae31fe1552b1bb3826bd5793b7",
+      "bytes": 4238,
+      "lines": 92
+    },
+    {
+      "id": "K24",
+      "name": "粘土",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K24_粘土.md",
+      "sha256": "1bafa3c2a0b822803864eede952223f5c0a190d4c5c4eeb4600ab216ebcf1517",
+      "bytes": 3479,
+      "lines": 75
+    },
+    {
+      "id": "K25",
+      "name": "皮克斯式 3D",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K25_皮克斯式 3D.md",
+      "sha256": "9e64cad4c7743e5885f0a63a3c294d0968f5fbd0c704ce79d7a0896365b74377",
+      "bytes": 3588,
+      "lines": 75
+    },
+    {
+      "id": "K26",
+      "name": "卡通渲染 3D",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K26_卡通渲染 3D.md",
+      "sha256": "546387d5f3d64a141ff0211f935a22bd7f565ba66e189f810d83e7204f83bc5d",
+      "bytes": 3217,
+      "lines": 76
+    },
+    {
+      "id": "K27",
+      "name": "低多边形",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K27_低多边形.md",
+      "sha256": "f86fe1062a27abeed561adfb2166b5739e682377da554b78e73ea16aff53b8d5",
+      "bytes": 2723,
+      "lines": 56
+    },
+    {
+      "id": "K28",
+      "name": "像素",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K28_像素.md",
+      "sha256": "32d6ffcc037132da8bad44a05aafa4b5e2f1b79ccb4dc315f911a45a8429be92",
+      "bytes": 2702,
+      "lines": 52
+    },
+    {
+      "id": "K29",
+      "name": "蓝图",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K29_蓝图.md",
+      "sha256": "a2bf07ecb80fb9fe6eb453c2cb4c8c060f30fb7f1b0eaddaba522078633c64ed",
+      "bytes": 3093,
+      "lines": 67
+    },
+    {
+      "id": "K2",
+      "name": "Q 版",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K2_Q 版.md",
+      "sha256": "cf5a9d09f8f5fd4821fe819f66b59537930c8a839c4156f59bda44425157e847",
+      "bytes": 3710,
+      "lines": 74
+    },
+    {
+      "id": "K30",
+      "name": "说明书线稿",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K30_说明书线稿.md",
+      "sha256": "bf78a9f33d936e6edaee47de43f2dc516ef9b158d69955b2408267e582b6a84d",
+      "bytes": 2784,
+      "lines": 61
+    },
+    {
+      "id": "K31",
+      "name": "平铺整理",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K31_平铺整理.md",
+      "sha256": "9e0e7bc93a2dddf6d899760600dfa4584fa06224bc6b665cf4313a96bbb11386",
+      "bytes": 3946,
+      "lines": 79
+    },
+    {
+      "id": "K32",
+      "name": "积木",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K32_积木.md",
+      "sha256": "3dadcc0ce1ef35344aa748e1c52d7fa24589b7e164ba7ae01fef01295d7934c6",
+      "bytes": 2488,
+      "lines": 50
+    },
+    {
+      "id": "K33",
+      "name": "地铁图",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K33_地铁图.md",
+      "sha256": "7c34e51545c89091858fedd067e16c076c3b694e4094f98e5fab89193c238600",
+      "bytes": 3372,
+      "lines": 67
+    },
+    {
+      "id": "K34",
+      "name": "赛博霓虹",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K34_赛博霓虹.md",
+      "sha256": "342ee5f131b9fcab03246b92f783fec6bb9237331dc4849feb8cde7e76c8dbae",
+      "bytes": 2334,
+      "lines": 53
+    },
+    {
+      "id": "K35",
+      "name": "旧学院风",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K35_旧学院风.md",
+      "sha256": "f539ba58c05ee55df6d5861d9191df092844c557efd641f78dff6e5f66a74a7f",
+      "bytes": 3715,
+      "lines": 80
+    },
+    {
+      "id": "K36",
+      "name": "丝网印刷",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K36_丝网印刷.md",
+      "sha256": "59506dddf5c05d83f17eed41fd1c42538fa7776e81c32098994f72372183b57d",
+      "bytes": 2624,
+      "lines": 63
+    },
+    {
+      "id": "K37",
+      "name": "哥特",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K37_哥特.md",
+      "sha256": "848137fc765016096f17df64e3396b6bda655d768a870effffdcd2d71a7e33cf",
+      "bytes": 2781,
+      "lines": 66
+    },
+    {
+      "id": "K38",
+      "name": "情景喜剧",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K38_情景喜剧.md",
+      "sha256": "58f995eea12ac675de09801881ee4f2e6e0653635161fdac770de374955e1e09",
+      "bytes": 4099,
+      "lines": 85
+    },
+    {
+      "id": "K3",
+      "name": "卡哇伊",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K3_卡哇伊.md",
+      "sha256": "8b163be51fbe54e85d1a6c14e1329b22f63c56b6ebc943c5e6943960f3dc7f9a",
+      "bytes": 2717,
+      "lines": 56
+    },
+    {
+      "id": "K4",
+      "name": "极简线条小人",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K4_极简线条小人.md",
+      "sha256": "a6e72ff5a4d7eafc9276eaa6ede962f1dc55313d025d0779e267a47b17dc2cd8",
+      "bytes": 1950,
+      "lines": 46
+    },
+    {
+      "id": "K5",
+      "name": "孟菲斯扁平人",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K5_孟菲斯扁平人.md",
+      "sha256": "3994866e5d0400ff5bd79b6e04efe92357bc24d0ce1bd89dbdba761ab1a713d1",
+      "bytes": 3194,
+      "lines": 67
+    },
+    {
+      "id": "K6",
+      "name": "清线漫画",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K6_清线漫画.md",
+      "sha256": "5400721333cc65e8e7ed857e2cc42da30df1a33426aa3f3dc192f32f1da6ceb4",
+      "bytes": 3002,
+      "lines": 60
+    },
+    {
+      "id": "K7",
+      "name": "日式动画",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K7_日式动画.md",
+      "sha256": "83b66e3916f35c8f8292b526d1c1642f600ae3450b8d5f44216fcd396c84367f",
+      "bytes": 5021,
+      "lines": 95
+    },
+    {
+      "id": "K8",
+      "name": "绘本",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K8_绘本.md",
+      "sha256": "55c0da3ff4099f5849bb91e38f656f0ef28583b5cff26cbbeb422fb0e371ae62",
+      "bytes": 3352,
+      "lines": 71
+    },
+    {
+      "id": "K9",
+      "name": "涂鸦",
+      "kind": "prompt",
+      "path": "风格提示词/K_卡通画风/K9_涂鸦.md",
+      "sha256": "d33409e265e9f908eb83759bfc5938c9daa3984ae2a8db0d07b18571ca7a9e1f",
+      "bytes": 2999,
+      "lines": 67
+    },
+    {
+      "id": "L10",
+      "name": "工程方案比较墙",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L10_工程方案比较墙.md",
+      "sha256": "045ed08f3b0a33a2c93c681885e6367871e36902a7d341aaf5df9c35e884f60c",
+      "bytes": 21192,
+      "lines": 277
+    },
+    {
+      "id": "L11",
+      "name": "激光点云扫描",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L11_激光点云扫描.md",
+      "sha256": "6945aff09e5fa2f87af9e5590283de14bdbd84430234219a2c6da3851bfa9f7e",
+      "bytes": 18585,
+      "lines": 231
+    },
+    {
+      "id": "L12",
+      "name": "白模投影",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L12_白模投影.md",
+      "sha256": "a57267c3f97199aad6e0a0e0497de4406ed0bb509f57fb6ca3a85a1b0a7e83b4",
+      "bytes": 20801,
+      "lines": 244
+    },
+    {
+      "id": "L13",
+      "name": "数据实体化",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L13_数据实体化.md",
+      "sha256": "c89cdc64fd51d61defeeaecafb7c281d482a6f968a4aa722e66bd61d32dc27d2",
+      "bytes": 20362,
+      "lines": 247
+    },
+    {
+      "id": "L14",
+      "name": "爆炸图拆解",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L14_爆炸图拆解.md",
+      "sha256": "b6a5fe81938739995628ef9990acd730f25a6961e670bbb174f9dc86b69e84ef",
+      "bytes": 19916,
+      "lines": 258
+    },
+    {
+      "id": "L15",
+      "name": "显微镜故事",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L15_显微镜故事.md",
+      "sha256": "3edc12d2f0a152f256cea36d16f836243bab2327bc7cc781602068093223128a",
+      "bytes": 20335,
+      "lines": 251
+    },
+    {
+      "id": "L16",
+      "name": "档案灯箱",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L16_档案灯箱.md",
+      "sha256": "86ce1dccca6a888271bde01c55ddfac09ad8b95741e4813e21981a893fd88a3b",
+      "bytes": 19324,
+      "lines": 217
+    },
+    {
+      "id": "L17",
+      "name": "蜡笔儿童绘本",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L17_蜡笔儿童绘本.md",
+      "sha256": "322b7b694b1db9129e57e3c714454d917a42188c7d0bd31851f917cad3b1880c",
+      "bytes": 17534,
+      "lines": 226
+    },
+    {
+      "id": "L18",
+      "name": "水彩笔刷",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L18_水彩笔刷.md",
+      "sha256": "6f0c75a1d1befce1e7f89ab74edd5457cc1bc95798551f12fc723a232a87149a",
+      "bytes": 36505,
+      "lines": 645
+    },
+    {
+      "id": "L19",
+      "name": "中国水墨",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L19_中国水墨.md",
+      "sha256": "0c208956acef9ca6d39fee271cbd2e39dd843a6869d808c7f1f486d92cb32a2d",
+      "bytes": 18487,
+      "lines": 247
+    },
+    {
+      "id": "L1",
+      "name": "字幕新闻",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L1_字幕新闻.md",
+      "sha256": "98bcde6b71d370575eec5a615baf567762ce38462ea24ae6c9d74a22c3a84ac5",
+      "bytes": 21583,
+      "lines": 217
+    },
+    {
+      "id": "L20",
+      "name": "油画厚涂",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L20_油画厚涂.md",
+      "sha256": "f46f4f0e9e15449257cd0f1c56ee79176c2899069690d1efa0a6392705553f32",
+      "bytes": 17079,
+      "lines": 232
+    },
+    {
+      "id": "L21",
+      "name": "一笔画",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L21_一笔画.md",
+      "sha256": "397f8259b395baed85aaa3d3946f94bb5e9dc0d943f295042684de761eed7b35",
+      "bytes": 15625,
+      "lines": 200
+    },
+    {
+      "id": "L22",
+      "name": "白板讲解",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L22_白板讲解.md",
+      "sha256": "0f4d7ccab5ff851768e5926e479fa7b62a0acf6a925cb11b79eb4906475b0bc5",
+      "bytes": 17873,
+      "lines": 222
+    },
+    {
+      "id": "L23",
+      "name": "钢笔淡彩",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L23_钢笔淡彩.md",
+      "sha256": "4added34aaae4667f1da8d1fa2dd091b637c098c4f59df7e1f437163943f02c7",
+      "bytes": 18778,
+      "lines": 256
+    },
+    {
+      "id": "L24",
+      "name": "皮影戏",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L24_皮影戏.md",
+      "sha256": "a2850b89a5e1f694954f938e860fb616934d43e76892ef2a637ff40882c88a5c",
+      "bytes": 19388,
+      "lines": 239
+    },
+    {
+      "id": "L25",
+      "name": "浮世绘",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L25_浮世绘.md",
+      "sha256": "c3372ef36d4e336372855a8ed1c045e418fe70fd3241ea12fac153ff1d627027",
+      "bytes": 20036,
+      "lines": 271
+    },
+    {
+      "id": "L26",
+      "name": "红色窗花剪纸",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L26_红色窗花剪纸.md",
+      "sha256": "7759abf46b5fe622b48dda01aad24ed1564dae0188de61df8da11fd9e94c38ad",
+      "bytes": 19658,
+      "lines": 261
+    },
+    {
+      "id": "L27",
+      "name": "纸雕灯影",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L27_纸雕灯影.md",
+      "sha256": "f2dbe0c52a528838abcaacd5333758751774542998b6803e03d2bf229aa4b7b0",
+      "bytes": 17090,
+      "lines": 221
+    },
+    {
+      "id": "L28",
+      "name": "Risograph 丝网印刷",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L28_Risograph 丝网印刷.md",
+      "sha256": "61820c29530c0f2772391883fd100107ed795bdc4722756bc3a1a522d875aab6",
+      "bytes": 18051,
+      "lines": 237
+    },
+    {
+      "id": "L29",
+      "name": "复古半调案卷",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L29_复古半调案卷.md",
+      "sha256": "be6232471e631cb0a021a16a0e2ef395d170b882da168efc1169e7af2592a0ba",
+      "bytes": 20053,
+      "lines": 267
+    },
+    {
+      "id": "L2",
+      "name": "1920 年代新闻片",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L2_1920 年代新闻片.md",
+      "sha256": "f0212f20deb1be2eb56de35b630bfb1932376063bee1b22beed93be1ead5394e",
+      "bytes": 24217,
+      "lines": 255
+    },
+    {
+      "id": "L30",
+      "name": "木刻版画",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L30_木刻版画.md",
+      "sha256": "8ae83aadb826ba0dda05bfd5c39b4eac6bcb1c3f1f4fe4d8d9a8b85d7a1ce41f",
+      "bytes": 17951,
+      "lines": 244
+    },
+    {
+      "id": "L31",
+      "name": "铜版画",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L31_铜版画.md",
+      "sha256": "4d2fae00aad7ba2f20cac1f54bc85f3b38b5b32647229ae45df4592fe004ea43",
+      "bytes": 16939,
+      "lines": 214
+    },
+    {
+      "id": "L32",
+      "name": "丝印旅行海报",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L32_丝印旅行海报.md",
+      "sha256": "5b28639724c40d624005214b87b87f0ceb949c19a18ffce37d5fa24e09a7c67a",
+      "bytes": 19148,
+      "lines": 269
+    },
+    {
+      "id": "L33",
+      "name": "瑞士动态排版",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L33_瑞士动态排版.md",
+      "sha256": "b11ed6a606e680809e9dba34d7a318c51470aa1136ca1dcfc7accaf9637f9c03",
+      "bytes": 14759,
+      "lines": 189
+    },
+    {
+      "id": "L34",
+      "name": "60s 间谍片头",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L34_60s 间谍片头.md",
+      "sha256": "d277d7ff791483a6effbf088a8c5a5ca1e9ec454b313a52ab594cbb60358aa1b",
+      "bytes": 17621,
+      "lines": 242
+    },
+    {
+      "id": "L35",
+      "name": "装饰艺术",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L35_装饰艺术.md",
+      "sha256": "01a5467228f948c92fccd6a97e32c96635f814b28914e74c6495b3c0dcebeaa3",
+      "bytes": 17458,
+      "lines": 217
+    },
+    {
+      "id": "L36",
+      "name": "蓝图 · 工程制图",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L36_蓝图 · 工程制图.md",
+      "sha256": "6e19f115b84ed2cf79faa9d53f5bcf1b9b575b695e21400db66ff11f398a7270",
+      "bytes": 19687,
+      "lines": 270
+    },
+    {
+      "id": "L37",
+      "name": "彩色玻璃窗",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L37_彩色玻璃窗.md",
+      "sha256": "9b52c9ad795f78e3fc4cc1e6601a139d58f76b63897de351a60fd7df4bdd9c80",
+      "bytes": 17655,
+      "lines": 246
+    },
+    {
+      "id": "L38",
+      "name": "象形运动图形",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L38_象形运动图形.md",
+      "sha256": "4126cce947b2a7bb7780dd776b143eaa45bd2d7f33051310b7566663d7b00bd8",
+      "bytes": 17334,
+      "lines": 212
+    },
+    {
+      "id": "L39",
+      "name": "ASCII · CRT 终端",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L39_ASCII · CRT 终端.md",
+      "sha256": "3f948c08b043643f30962113215aa4885d48cf72d4a277bb248bbccd93117376",
+      "bytes": 16362,
+      "lines": 198
+    },
+    {
+      "id": "L3",
+      "name": "倒计时分屏",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L3_倒计时分屏.md",
+      "sha256": "e3c5e1ae1fa81d2de4eefefbd3e577f1a99c8aedae0e46aaa6888d67d8c5c7d9",
+      "bytes": 22873,
+      "lines": 242
+    },
+    {
+      "id": "L40",
+      "name": "数据叙事",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L40_数据叙事.md",
+      "sha256": "200b3dfa95844ca9f4cb3009ec60fe637670caa925e455552cf7f88c630c3c56",
+      "bytes": 17103,
+      "lines": 242
+    },
+    {
+      "id": "L41",
+      "name": "等距信息图",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L41_等距信息图.md",
+      "sha256": "b7dba2341842afec4d2aae6d0190d4ec7f654ef249baca70b377377450880dca",
+      "bytes": 18196,
+      "lines": 234
+    },
+    {
+      "id": "L42",
+      "name": "暗色科技发布",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L42_暗色科技发布.md",
+      "sha256": "97bf1afbd5315ebcf44bdc000a5fde2b689c1f4b193a7c3bff2a4da67802b6e9",
+      "bytes": 18154,
+      "lines": 235
+    },
+    {
+      "id": "L43",
+      "name": "活体实机录屏",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L43_活体实机录屏.md",
+      "sha256": "987420ebe35ae70be913a4d627c842b3607858f6eeb9d7688914a82cfea8a008",
+      "bytes": 19431,
+      "lines": 277
+    },
+    {
+      "id": "L44",
+      "name": "科幻全息界面",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L44_科幻全息界面.md",
+      "sha256": "020e8d622e533f26d0d4612524282c11590c952616e8f40c4de5ec3377a653a5",
+      "bytes": 21863,
+      "lines": 326
+    },
+    {
+      "id": "L45",
+      "name": "1930s 橡皮管卡通",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L45_1930s 橡皮管卡通.md",
+      "sha256": "f47551f4661469c87849dac5a13100833d5051d8a7d7f8dc07dc94a347bca860",
+      "bytes": 22727,
+      "lines": 298
+    },
+    {
+      "id": "L46",
+      "name": "80 年代赛璐璐动画",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L46_80 年代赛璐璐动画.md",
+      "sha256": "8995037a956ae0aa775a62c27adf1b991d4fef5fcd160ee02e26edea3aac11e0",
+      "bytes": 18554,
+      "lines": 232
+    },
+    {
+      "id": "L47",
+      "name": "科幻情景喜剧卡通",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L47_科幻情景喜剧卡通.md",
+      "sha256": "958e72bdb21428279a2ca54e6eae5ee225fde7a5b85120d947deb4c4a1d6bf78",
+      "bytes": 16925,
+      "lines": 207
+    },
+    {
+      "id": "L48",
+      "name": "50s 扁平卡通",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L48_50s 扁平卡通.md",
+      "sha256": "2802c472ac1fbde217e070a61309dc626e440aa091e4f09b68a373f1d609291e",
+      "bytes": 17246,
+      "lines": 215
+    },
+    {
+      "id": "L49",
+      "name": "16-bit 像素 RPG",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L49_16-bit 像素 RPG.md",
+      "sha256": "6ad106388e2b76a14d01324c63a82c0df633e0f526580b975e9d16dac51513bf",
+      "bytes": 16134,
+      "lines": 215
+    },
+    {
+      "id": "L4",
+      "name": "延时摄影交响",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L4_延时摄影交响.md",
+      "sha256": "bdc279272e8f124f9a16227203d32cfc60345cf052b2b4d379c36c71cc526ba2",
+      "bytes": 24538,
+      "lines": 257
+    },
+    {
+      "id": "L50",
+      "name": "HD-2D",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L50_HD-2D.md",
+      "sha256": "01cd9b23de7ef4a4266a321f520b85e05de1bdaed73530952ed87fd0a838748a",
+      "bytes": 17909,
+      "lines": 221
+    },
+    {
+      "id": "L51",
+      "name": "微游戏快闪",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L51_微游戏快闪.md",
+      "sha256": "1a0c45a465a522bf7e8cc7a1fecfce78bcca60cb16bce42ff7f55d2e717641ec",
+      "bytes": 18997,
+      "lines": 260
+    },
+    {
+      "id": "L52",
+      "name": "综艺节奏扁平",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L52_综艺节奏扁平.md",
+      "sha256": "382d83ee048a793d02ecb6eb00016919b27974a5a2cf55a0ae6c3a99888aca5e",
+      "bytes": 17484,
+      "lines": 231
+    },
+    {
+      "id": "L53",
+      "name": "1920s 默片",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L53_1920s 默片.md",
+      "sha256": "d13d2bb5d83a2734ec922ea86f68b617619346db36a05330ed7e887f078efbf4",
+      "bytes": 18908,
+      "lines": 260
+    },
+    {
+      "id": "L54",
+      "name": "后室 · 新怪谈",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L54_后室 · 新怪谈.md",
+      "sha256": "3817fb46edbcd9696b60eeadebce66f9dea9fa63533d38109288c0110cfb0bc2",
+      "bytes": 18984,
+      "lines": 250
+    },
+    {
+      "id": "L55",
+      "name": "积木玩具",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L55_积木玩具.md",
+      "sha256": "ce593ddc7fd8743b975957f84b0cb7493c165537a20dd5d91fd1499ec1677424",
+      "bytes": 18400,
+      "lines": 230
+    },
+    {
+      "id": "L56",
+      "name": "纸片立体书",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L56_纸片立体书.md",
+      "sha256": "fdb871256c5d0ef15e6161912f14a1967206b1e5813acca2cc5eaf447bf2290b",
+      "bytes": 18705,
+      "lines": 257
+    },
+    {
+      "id": "L57",
+      "name": "移轴微缩",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L57_移轴微缩.md",
+      "sha256": "e28e06a4fe0675898af5397db24a1983de00ce9c7a6b15eb903214da4c75930f",
+      "bytes": 17211,
+      "lines": 202
+    },
+    {
+      "id": "L58",
+      "name": "低多边形等距",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L58_低多边形等距.md",
+      "sha256": "fdfc96c808125d595a560cae655d88376fa1a24f07d6f6db666e5413e1a95c8e",
+      "bytes": 19181,
+      "lines": 237
+    },
+    {
+      "id": "L59",
+      "name": "玻璃质感产品",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L59_玻璃质感产品.md",
+      "sha256": "3a066221a8f332e99121bc01c95deeebc2c480d871e6886d1907e1e191b47c88",
+      "bytes": 17585,
+      "lines": 227
+    },
+    {
+      "id": "L5",
+      "name": "视觉调查",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L5_视觉调查.md",
+      "sha256": "093a6cbe2d9b4ac70ba769f17f03c898cf76e1235029e68d168db568eddc8e94",
+      "bytes": 27359,
+      "lines": 300
+    },
+    {
+      "id": "L6",
+      "name": "构成主义蒙太奇",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L6_构成主义蒙太奇.md",
+      "sha256": "7f2cc942f6fcaee6ee9ac8b58df3c1ce16ecf116d2fb9e7dc03322827652e22b",
+      "bytes": 24589,
+      "lines": 254
+    },
+    {
+      "id": "L7",
+      "name": "体育战术板",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L7_体育战术板.md",
+      "sha256": "569cdaa493a3bc44ab7afd511d67061d6ea2e0c8d488df766c36e59d9532f5f5",
+      "bytes": 27062,
+      "lines": 329
+    },
+    {
+      "id": "L8",
+      "name": "电视新闻包装",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L8_电视新闻包装.md",
+      "sha256": "6d161523de56713a12b800e02f487bdb7943b50ed97948c3e20626e9ad651517",
+      "bytes": 30264,
+      "lines": 343
+    },
+    {
+      "id": "L9",
+      "name": "卫星地图简报",
+      "kind": "prompt",
+      "path": "风格提示词/L_Lemo-Opuscar/L9_卫星地图简报.md",
+      "sha256": "17f3c31834a75831b28126d57536ce6ea1cd77c0697da98f82d8bb1d2967f166",
+      "bytes": 20352,
+      "lines": 263
+    },
+    {
+      "id": "M10",
+      "name": "把一个抽象概念、一种情绪做成画面",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M10_把一个抽象概念、一种情绪做成画面.md",
+      "sha256": "8f3e91cd7c4251e5d93320aa187bd0717b9ebab8ab0bd5b7e8a6bb6056fbf9a9",
+      "bytes": 15764,
+      "lines": 278
+    },
+    {
+      "id": "M11",
+      "name": "人生循环",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M11_人生循环.md",
+      "sha256": "218dcca49f5e713ff5ac714f367bcc51d66f0a51f81cfa694f4cdd4f978d8938",
+      "bytes": 16770,
+      "lines": 238
+    },
+    {
+      "id": "M12",
+      "name": "剪纸皮影",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M12_剪纸皮影.md",
+      "sha256": "514a7c84b0bc9cb30b1999022c90b2c752641daef7761f754269ba4f571cd5bd",
+      "bytes": 12104,
+      "lines": 228
+    },
+    {
+      "id": "M13",
+      "name": "手绘定格，第一人称",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M13_手绘定格，第一人称.md",
+      "sha256": "7b4588367166fc09d67af56f978c3c84315dbedffe81c141a70cb570c78565d0",
+      "bytes": 13607,
+      "lines": 235
+    },
+    {
+      "id": "M14",
+      "name": "纪录片访谈体",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M14_纪录片访谈体.md",
+      "sha256": "d6e4407363405fe7027dc1a06066c331ca504e40c376a230f2206eb51609fc07",
+      "bytes": 4631,
+      "lines": 81
+    },
+    {
+      "id": "M15",
+      "name": "翻书绘本体",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M15_翻书绘本体.md",
+      "sha256": "f1a99316305ccd3b5c6dce6440f6f334160a404687bc7935b3450e0c0e462709",
+      "bytes": 5048,
+      "lines": 92
+    },
+    {
+      "id": "M16",
+      "name": "双人对话体",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M16_双人对话体.md",
+      "sha256": "0d7ad6d82f548f4990a86a1afc68dc798628739b5f92e824bd05a87b7c9633b4",
+      "bytes": 4012,
+      "lines": 67
+    },
+    {
+      "id": "M17",
+      "name": "预告片式快剪",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M17_预告片式快剪.md",
+      "sha256": "8f0f4ca5068a6da80c145dc95fbe0510f205531e4fc53a9faf4b9b9490ee9704",
+      "bytes": 3748,
+      "lines": 65
+    },
+    {
+      "id": "M18",
+      "name": "数学·科学讲解（3Blue1Brown 那种）",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M18_数学·科学讲解（3Blue1Brown 那种）.md",
+      "sha256": "759476822032a2d451d26d5b24c5e8d7071b99aa79a3e8a4d03b4271e059ac7d",
+      "bytes": 16640,
+      "lines": 290
+    },
+    {
+      "id": "M19",
+      "name": "零基础科普",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M19_零基础科普.md",
+      "sha256": "25bd76a9382038e9e8fc981a726734e3961f6d6021bc6db7dfa014d6e05279fb",
+      "bytes": 18166,
+      "lines": 298
+    },
+    {
+      "id": "M1",
+      "name": "白板手绘讲解",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M1_白板手绘讲解.md",
+      "sha256": "2ec92f43ef80baa2a0c3a4d85f3cfa1fccf4bc1b915cd2018e6fb9f05e153eeb",
+      "bytes": 13099,
+      "lines": 315
+    },
+    {
+      "id": "M20",
+      "name": "时间线·历史",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M20_时间线·历史.md",
+      "sha256": "8c2199d7930eb03d7dd1400989ae925de54070e00a6ba738c0acadf01a81c46e",
+      "bytes": 12559,
+      "lines": 225
+    },
+    {
+      "id": "M21",
+      "name": "原理拆解（它是怎么工作的）",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M21_原理拆解（它是怎么工作的）.md",
+      "sha256": "5271106ba89f31569ff680c4f65610c01c89351e280416c1b0d04551728976ad",
+      "bytes": 17791,
+      "lines": 259
+    },
+    {
+      "id": "M22",
+      "name": "配方式步骤",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M22_配方式步骤.md",
+      "sha256": "a8cc83ae253204717b6619b609753dcafa06617be95e641ca8266cf8b30a92dd",
+      "bytes": 13110,
+      "lines": 247
+    },
+    {
+      "id": "M23",
+      "name": "五幕讲解（万能讲解模板）",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M23_五幕讲解（万能讲解模板）.md",
+      "sha256": "eecc89f60bfe0b0c63f08caaec719a5db37ce8ca2750ab6f17d80f7bfe316219",
+      "bytes": 9419,
+      "lines": 154
+    },
+    {
+      "id": "M24",
+      "name": "四段式发布片",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M24_四段式发布片.md",
+      "sha256": "42efda65dbb05b03d0b49d9d007b6759b72e975e21e8646cefd4332aa1fd752f",
+      "bytes": 16396,
+      "lines": 259
+    },
+    {
+      "id": "M25",
+      "name": "歌词卡点",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M25_歌词卡点.md",
+      "sha256": "af5b00bcb0816041998c908af9074c291c1cd96b82f6493a7eb17a37fddd13bc",
+      "bytes": 3309,
+      "lines": 78
+    },
+    {
+      "id": "M26",
+      "name": "声音驱动画面",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M26_声音驱动画面.md",
+      "sha256": "474da6e80c197fd4a2f8939b8a46e79529ba03f9f77c71490a36f8cab6c69729",
+      "bytes": 3165,
+      "lines": 66
+    },
+    {
+      "id": "M27",
+      "name": "无对白短片，声音讲一半",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M27_无对白短片，声音讲一半.md",
+      "sha256": "f34a51b828be1783b26a91ec87d43c02a58952781201c249b6fdfd5e4e589e14",
+      "bytes": 3317,
+      "lines": 73
+    },
+    {
+      "id": "M28",
+      "name": "对称暖色的电影感空镜",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M28_对称暖色的电影感空镜.md",
+      "sha256": "e7da9035659145f29f06fb8082c7588147799d9b69d25f05f73154ad8d6497fa",
+      "bytes": 4107,
+      "lines": 87
+    },
+    {
+      "id": "M29",
+      "name": "日落天空的 3D 空镜加一句话",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M29_日落天空的 3D 空镜加一句话.md",
+      "sha256": "2fab472caaec7259beb238f705c2f3a833f15733b9ece9df9e0acf0a6dd9f000",
+      "bytes": 3534,
+      "lines": 71
+    },
+    {
+      "id": "M2",
+      "name": "纸感手写笔记",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M2_纸感手写笔记.md",
+      "sha256": "ea822dd84efb7a05cc18a7f62dfa41892aa02050d35e10c5350be2e07ce37dd5",
+      "bytes": 11660,
+      "lines": 231
+    },
+    {
+      "id": "M30",
+      "name": "东方意境",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M30_东方意境.md",
+      "sha256": "5f4be81423de88e2efe3237f81fa2ad83eb644f4b1d0e51d1e61e24d395b66f6",
+      "bytes": 4757,
+      "lines": 87
+    },
+    {
+      "id": "M31",
+      "name": "粘土定格 MV",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M31_粘土定格 MV.md",
+      "sha256": "85954e5376ceb9df7cdbf3bf3153d40bbdd864661a33e8201e07b0fcbc0309b5",
+      "bytes": 3864,
+      "lines": 73
+    },
+    {
+      "id": "M32",
+      "name": "竖屏快节奏 POV",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M32_竖屏快节奏 POV.md",
+      "sha256": "dde1c12acf53d3fec304bfec86d8997bd9acf9068dba8cddac7fafe1550a669b",
+      "bytes": 5349,
+      "lines": 88
+    },
+    {
+      "id": "M33",
+      "name": "从一个点拉远到宇宙",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M33_从一个点拉远到宇宙.md",
+      "sha256": "41ca1d9d116e86b9d9ec164c748e1af96d50527aa38f2a4d69c380480d2e6a83",
+      "bytes": 4501,
+      "lines": 92
+    },
+    {
+      "id": "M34",
+      "name": "新闻快讯盘点",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M34_新闻快讯盘点.md",
+      "sha256": "d0525754dfc228cb7b5139c0a45c7f74043b44a71727e2db9bf90ccc2be3d7ea",
+      "bytes": 4570,
+      "lines": 91
+    },
+    {
+      "id": "M35",
+      "name": "数据可视化动效",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M35_数据可视化动效.md",
+      "sha256": "5d7ea61cce179e614f87d9be1c748f6452175900c08c64abdbb6c1cfc6c1070c",
+      "bytes": 6241,
+      "lines": 101
+    },
+    {
+      "id": "M36",
+      "name": "破框",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M36_破框.md",
+      "sha256": "fa3f4921069102e32348f6aa6e7f845696fd748212460240ae04cd457fe7313b",
+      "bytes": 3619,
+      "lines": 75
+    },
+    {
+      "id": "M37",
+      "name": "Logo 慢慢拼出来（片头片尾）",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M37_Logo 慢慢拼出来（片头片尾）.md",
+      "sha256": "cbe6a0e21ccad706588722c1b24a54bd80e21b4d590c2cefa0ccd6181a63b364",
+      "bytes": 3220,
+      "lines": 78
+    },
+    {
+      "id": "M38",
+      "name": "一个形状变到底",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M38_一个形状变到底.md",
+      "sha256": "89d1cf1799def30b2a168913cea80eb2e617a7eb5eff78ef6120b9dd3d6a4a3b",
+      "bytes": 4797,
+      "lines": 86
+    },
+    {
+      "id": "M39",
+      "name": "戏剧舞台体",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M39_戏剧舞台体.md",
+      "sha256": "b23d1caf57565e438ac4f8dddc9220ba248745855f61bb3ced666fa386f8337e",
+      "bytes": 4788,
+      "lines": 90
+    },
+    {
+      "id": "M3",
+      "name": "文字建筑（口播金句专用）",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M3_文字建筑（口播金句专用）.md",
+      "sha256": "dd88b107c03c87ce1a42e82868918e3cf7b809e9c073125e4f93e936aead6be5",
+      "bytes": 16654,
+      "lines": 313
+    },
+    {
+      "id": "M40",
+      "name": "产品开箱展示",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M40_产品开箱展示.md",
+      "sha256": "f881b9433fb64770e1ebb2129c392b8690f57bf038a92c1b6b43701cc796e85b",
+      "bytes": 4413,
+      "lines": 84
+    },
+    {
+      "id": "M4",
+      "name": "一个元素串全片",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M4_一个元素串全片.md",
+      "sha256": "f7e99b4da20d38144d9fe311a5b755447b41d144efa5f2bcbb2ce245b30754b9",
+      "bytes": 20692,
+      "lines": 412
+    },
+    {
+      "id": "M5",
+      "name": "一镜到底",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M5_一镜到底.md",
+      "sha256": "b8069e0b28db0117513178d70adc7728c3a30f1ec41c395aec451460df9e02ab",
+      "bytes": 28984,
+      "lines": 604
+    },
+    {
+      "id": "M6",
+      "name": "苹果发布会风",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M6_苹果发布会风.md",
+      "sha256": "8c8c7b293124586c43f02601fd5280b4ac7f57c25148eac1484c952f909556cb",
+      "bytes": 24705,
+      "lines": 448
+    },
+    {
+      "id": "M7",
+      "name": "极简卡点",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M7_极简卡点.md",
+      "sha256": "730c2e1e7d57a44e12587e9740c5f6ec0f98a67bf74e2a430d993b1d8995a44a",
+      "bytes": 19114,
+      "lines": 379
+    },
+    {
+      "id": "M8",
+      "name": "口播 + 逐字字幕",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M8_口播 + 逐字字幕.md",
+      "sha256": "ba6bac128f4c9769d922da453849fe2a13e55d29f2d49ca7167c0c8f356f2ed1",
+      "bytes": 21336,
+      "lines": 392
+    },
+    {
+      "id": "M9",
+      "name": "情绪弧线：混乱、掌控、清晰",
+      "kind": "prompt",
+      "path": "风格提示词/M_动态风格/M9_情绪弧线：混乱、掌控、清晰.md",
+      "sha256": "deaf375c601b5d4a548678ea6561e4896aacc2c560f2bf28808db37d593c4081",
+      "bytes": 17921,
+      "lines": 297
+    },
+    {
+      "id": "O10",
+      "name": "左拉传",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O10_左拉传.md",
+      "sha256": "b8703c2fcbdc80ba33ba89e5dcd9302c8d880cecd6d4330bb2bb08344ddcb1ab",
+      "bytes": 3282,
+      "lines": 37
+    },
+    {
+      "id": "O11",
+      "name": "浮生若梦",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O11_浮生若梦.md",
+      "sha256": "f4b76fb765b8349ea0eff36fb2f70696a5a6b71e2319464600f36e7e704df881",
+      "bytes": 3164,
+      "lines": 37
+    },
+    {
+      "id": "O12",
+      "name": "乱世佳人",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O12_乱世佳人.md",
+      "sha256": "41104dc411f0abfb03b6ccc713fe7e02b8ed734601e4de75521ef30bac4f4913",
+      "bytes": 3533,
+      "lines": 39
+    },
+    {
+      "id": "O13",
+      "name": "蝴蝶梦",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O13_蝴蝶梦.md",
+      "sha256": "c51a07056f2ec076a7462d7418545a23a94af4a062428fbfbafea21f32473d00",
+      "bytes": 3251,
+      "lines": 38
+    },
+    {
+      "id": "O14",
+      "name": "青山翠谷",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O14_青山翠谷.md",
+      "sha256": "9bbe8f065ff5cc6398e4453c4bfcd5616bdc98de350b081710baaa1685d44ac8",
+      "bytes": 3173,
+      "lines": 37
+    },
+    {
+      "id": "O15",
+      "name": "忠勇之家",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O15_忠勇之家.md",
+      "sha256": "37901942693685730f59dbdc65f663b31cd81cee66aad01bc1ae1a1dd09fab1f",
+      "bytes": 3303,
+      "lines": 37
+    },
+    {
+      "id": "O16",
+      "name": "卡萨布兰卡",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O16_卡萨布兰卡.md",
+      "sha256": "6b56437a72e1248e2325e42d8d520320832758ba3b5e358ed4f7d3ef02326eba",
+      "bytes": 3189,
+      "lines": 36
+    },
+    {
+      "id": "O17",
+      "name": "与我同行",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O17_与我同行.md",
+      "sha256": "d68363ba2fae83c1c0c6e7566a42789cf22d2777eb82d9db7253e3606f2d7aee",
+      "bytes": 3156,
+      "lines": 37
+    },
+    {
+      "id": "O18",
+      "name": "失去的周末",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O18_失去的周末.md",
+      "sha256": "95652ed4577b92d3b2c5f67025430d2e2316526a06df0771ffbf48c964c9fe3f",
+      "bytes": 3134,
+      "lines": 37
+    },
+    {
+      "id": "O19",
+      "name": "黄金时代",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O19_黄金时代.md",
+      "sha256": "afa4a7444e79b1b95dc0b57aff7b3dc1caea8e888ab1e883ecdc9af9466804b1",
+      "bytes": 3165,
+      "lines": 37
+    },
+    {
+      "id": "O1",
+      "name": "翼",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O1_翼.md",
+      "sha256": "e434e8a0f05c99e315188a1a5b1c78f00847db698e6fcc74ee655227748a3648",
+      "bytes": 3586,
+      "lines": 40
+    },
+    {
+      "id": "O20",
+      "name": "君子协定",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O20_君子协定.md",
+      "sha256": "6a7afb97f6256ba7a624090fc7717230ed54b14b650dc68c50892bc8cb331491",
+      "bytes": 3161,
+      "lines": 37
+    },
+    {
+      "id": "O21",
+      "name": "王子复仇记",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O21_王子复仇记.md",
+      "sha256": "ea94953fd3999b146d2f59576d4647d921b19cb57000a2cadb52dc0131e5debc",
+      "bytes": 3148,
+      "lines": 37
+    },
+    {
+      "id": "O22",
+      "name": "国王班底",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O22_国王班底.md",
+      "sha256": "bc1da082674c25b3b4e55f9d48126cf3ebb2488467da3ad72d70b7cdcedb9285",
+      "bytes": 3262,
+      "lines": 37
+    },
+    {
+      "id": "O23",
+      "name": "彗星美人",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O23_彗星美人.md",
+      "sha256": "b6bb4f9d6e6af9cd7505737f64f5829cd99cc6455a1c93d3a892d36e087df353",
+      "bytes": 3068,
+      "lines": 37
+    },
+    {
+      "id": "O24",
+      "name": "一个美国人在巴黎",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O24_一个美国人在巴黎.md",
+      "sha256": "f7fc49a3ab2f0abb09c9f7c112154fc490416c78ff31887d02051f722262520f",
+      "bytes": 3270,
+      "lines": 37
+    },
+    {
+      "id": "O25",
+      "name": "戏王之王",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O25_戏王之王.md",
+      "sha256": "cfd4b1c83aabb53e5e1eba769d0496ce4d3a03e1f48bce5981567dd04dd43b04",
+      "bytes": 3338,
+      "lines": 37
+    },
+    {
+      "id": "O26",
+      "name": "乱世忠魂",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O26_乱世忠魂.md",
+      "sha256": "f2097d1ca6ec324a333621c59987c2d6a3afc1f47f66268de5d5e4e414336bff",
+      "bytes": 3054,
+      "lines": 37
+    },
+    {
+      "id": "O27",
+      "name": "码头风云",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O27_码头风云.md",
+      "sha256": "5d91d29f577ec03ef746c55a6ed7b2825c4e1eb8afcc7c90586e018ff73cae37",
+      "bytes": 3270,
+      "lines": 37
+    },
+    {
+      "id": "O28",
+      "name": "君子好逑",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O28_君子好逑.md",
+      "sha256": "3f3c2342d466f3f0a0a0e655affecd90c5bfcfd1a86164232e1c38fa361a38a2",
+      "bytes": 3162,
+      "lines": 37
+    },
+    {
+      "id": "O29",
+      "name": "环游地球八十天",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O29_环游地球八十天.md",
+      "sha256": "6160a6c3c0a1e4e873653238cd0e546d62deee4e50fb19286f14c201aa463353",
+      "bytes": 3266,
+      "lines": 37
+    },
+    {
+      "id": "O2",
+      "name": "百老汇旋律",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O2_百老汇旋律.md",
+      "sha256": "0c13178334ac8a75f6913eeaf240502459834bb57a92083c1d25e542d2cc47b5",
+      "bytes": 3449,
+      "lines": 39
+    },
+    {
+      "id": "O30",
+      "name": "桂河大桥",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O30_桂河大桥.md",
+      "sha256": "b25d4c3ebd9864c3f9f8454f614a3970c9383e211e26a2bad97ac48e843c43bd",
+      "bytes": 3142,
+      "lines": 37
+    },
+    {
+      "id": "O31",
+      "name": "金粉世界",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O31_金粉世界.md",
+      "sha256": "69caeacaf1d1d159de87f175c40d1e34141acc958420c89125ae58132528170f",
+      "bytes": 3246,
+      "lines": 37
+    },
+    {
+      "id": "O32",
+      "name": "宾虚",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O32_宾虚.md",
+      "sha256": "e62e566ceff1333f3ea14286c3e991640f400fc6b0d143b3489e526b046fa578",
+      "bytes": 3599,
+      "lines": 40
+    },
+    {
+      "id": "O33",
+      "name": "桃色公寓",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O33_桃色公寓.md",
+      "sha256": "0f18686c2e3137441c2ec99277f89f496f054672f8cffa4419c93c9d40e4e34d",
+      "bytes": 3013,
+      "lines": 36
+    },
+    {
+      "id": "O34",
+      "name": "西区故事",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O34_西区故事.md",
+      "sha256": "f6da0f4bbe081843c9b84b075d29d52e6ddf1413331eb73f7fea0581276be8a8",
+      "bytes": 3279,
+      "lines": 38
+    },
+    {
+      "id": "O35",
+      "name": "阿拉伯的劳伦斯",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O35_阿拉伯的劳伦斯.md",
+      "sha256": "02c9c9588e90d90665bfa8261873eb1cb314bdcdcf0c72a420e93296335cf11a",
+      "bytes": 3150,
+      "lines": 37
+    },
+    {
+      "id": "O36",
+      "name": "汤姆·琼斯",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O36_汤姆·琼斯.md",
+      "sha256": "d738122cfe427f70e7f0210bcf1aa4e29a9838a84c3f75618f368d220f7b1832",
+      "bytes": 3209,
+      "lines": 36
+    },
+    {
+      "id": "O37",
+      "name": "窈窕淑女",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O37_窈窕淑女.md",
+      "sha256": "151789dd8045ae6bf18c5a336bae7d44f39a81c875c2ca9f7e30ed155355e31c",
+      "bytes": 3146,
+      "lines": 37
+    },
+    {
+      "id": "O38",
+      "name": "音乐之声",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O38_音乐之声.md",
+      "sha256": "5c68ad07311df87308a2fa92915a82d6cd91fd1b28975bf519b8394ad5c7d50a",
+      "bytes": 3210,
+      "lines": 37
+    },
+    {
+      "id": "O39",
+      "name": "日月精忠",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O39_日月精忠.md",
+      "sha256": "1bc393ab149377ce0d59cd8298827428da707492c8d7e54215781ab63b78397a",
+      "bytes": 3195,
+      "lines": 36
+    },
+    {
+      "id": "O3",
+      "name": "西线无战事",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O3_西线无战事.md",
+      "sha256": "c0e1369d4f91f6ce17ba58cfffaf5600fdb8a6700ce00f829c57b3738c046ffc",
+      "bytes": 3284,
+      "lines": 39
+    },
+    {
+      "id": "O40",
+      "name": "炎热的夜晚",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O40_炎热的夜晚.md",
+      "sha256": "ca571f69e2436505585726a1893acc9350f322dafb0aef5a4a14ad88f5c9a61e",
+      "bytes": 3189,
+      "lines": 37
+    },
+    {
+      "id": "O41",
+      "name": "雾都孤儿",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O41_雾都孤儿.md",
+      "sha256": "d018b805663f879b5f74e85f77cecc4800597dee4d1194b5133642e8c2fa847a",
+      "bytes": 3283,
+      "lines": 37
+    },
+    {
+      "id": "O42",
+      "name": "午夜牛郎",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O42_午夜牛郎.md",
+      "sha256": "b4685c686883109af39e092490add7a271e899f798583bd6eee2d4475324c315",
+      "bytes": 3355,
+      "lines": 37
+    },
+    {
+      "id": "O43",
+      "name": "巴顿将军",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O43_巴顿将军.md",
+      "sha256": "3f66dabcd2c7f6db115ded70aed2101a64fb9938d6583ebe47738c0df7a13dce",
+      "bytes": 3232,
+      "lines": 37
+    },
+    {
+      "id": "O44",
+      "name": "法国贩毒网",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O44_法国贩毒网.md",
+      "sha256": "34dbe49c1bec37945d0f852e5c0b8e9dfb0ca5fcafd4b75ba4f3ac58a954a6fe",
+      "bytes": 3253,
+      "lines": 37
+    },
+    {
+      "id": "O45",
+      "name": "教父",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O45_教父.md",
+      "sha256": "009b8be63fc4d7bcf7a947d87231a086973d703edb132b11bca0a55d10de6648",
+      "bytes": 3228,
+      "lines": 38
+    },
+    {
+      "id": "O46",
+      "name": "骗中骗",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O46_骗中骗.md",
+      "sha256": "1ad7ba50d92ad4804e6dd4ec60d39815e0fcb4e3b71abd1c5ddf8502ddad5091",
+      "bytes": 2986,
+      "lines": 35
+    },
+    {
+      "id": "O47",
+      "name": "教父2",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O47_教父2.md",
+      "sha256": "dc9736eebc90cc57d4bc21c4fed5b1915b002658a0a3c37526ceed53714155d9",
+      "bytes": 3260,
+      "lines": 37
+    },
+    {
+      "id": "O48",
+      "name": "飞越疯人院",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O48_飞越疯人院.md",
+      "sha256": "b5b5f8ad558e30b27462ee400ca29fec7b3fc74fdc767b54a95f59901bd761a7",
+      "bytes": 3104,
+      "lines": 35
+    },
+    {
+      "id": "O49",
+      "name": "洛奇",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O49_洛奇.md",
+      "sha256": "f32e886b0e19b257ba42bb204c0fdc53071b0bbbf888df596e1f766212105f56",
+      "bytes": 3299,
+      "lines": 39
+    },
+    {
+      "id": "O4",
+      "name": "壮志千秋",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O4_壮志千秋.md",
+      "sha256": "5675387637d0279a199631a90539b59e82ac5c7b4e26ce24fbc9de833c4dfd39",
+      "bytes": 3041,
+      "lines": 36
+    },
+    {
+      "id": "O50",
+      "name": "安妮·霍尔",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O50_安妮·霍尔.md",
+      "sha256": "c4b374a9d9ccedc3b223583e23f36b85279fe5c9c830951deaedc2331ab52c2f",
+      "bytes": 3284,
+      "lines": 37
+    },
+    {
+      "id": "O51",
+      "name": "猎鹿人",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O51_猎鹿人.md",
+      "sha256": "36e9b345a870e2716c28aacaa58309d765858d904d8f9492473518aa24becbc7",
+      "bytes": 3194,
+      "lines": 38
+    },
+    {
+      "id": "O52",
+      "name": "克莱默夫妇",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O52_克莱默夫妇.md",
+      "sha256": "63b509069b9abe01039cb657ed2f61436aa378d7bbab5bbaddba1bc2e947062f",
+      "bytes": 3252,
+      "lines": 37
+    },
+    {
+      "id": "O53",
+      "name": "普通人",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O53_普通人.md",
+      "sha256": "1009e97f56fd33fe96e9d0ebf9e7898f02bbf3b309587f00e95dd89dc469a486",
+      "bytes": 3297,
+      "lines": 37
+    },
+    {
+      "id": "O54",
+      "name": "烈火战车",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O54_烈火战车.md",
+      "sha256": "54c9a1b3df696b4d6d87b6593b20391cda234f0b2e1ab099a6ba5adb2fbc05d7",
+      "bytes": 3297,
+      "lines": 38
+    },
+    {
+      "id": "O55",
+      "name": "甘地传",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O55_甘地传.md",
+      "sha256": "3df780efe944dc038eef8b473d059f394796453d5708fb8e8ff7764d32c8464a",
+      "bytes": 3122,
+      "lines": 37
+    },
+    {
+      "id": "O56",
+      "name": "母女情深",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O56_母女情深.md",
+      "sha256": "4ecd0aec3e9aac34aff4c43390b48d8b6899f097a57148603578d8444bf19ba4",
+      "bytes": 3263,
+      "lines": 37
+    },
+    {
+      "id": "O57",
+      "name": "莫扎特传",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O57_莫扎特传.md",
+      "sha256": "d5813d26617a0d006e03fda97c6b6db1aa58a620ec47ee1830070167f714e9b4",
+      "bytes": 3181,
+      "lines": 36
+    },
+    {
+      "id": "O58",
+      "name": "走出非洲",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O58_走出非洲.md",
+      "sha256": "1d78d9a33862605fca9f149ad6338f513c5fd31988720e6973cf53a0e25cc27a",
+      "bytes": 3277,
+      "lines": 37
+    },
+    {
+      "id": "O59",
+      "name": "野战排",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O59_野战排.md",
+      "sha256": "57152910d9cc015a0d155f6ccae0618824aa90e581a35d524693e8cf23e36d05",
+      "bytes": 3233,
+      "lines": 37
+    },
+    {
+      "id": "O5",
+      "name": "大饭店",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O5_大饭店.md",
+      "sha256": "821ea58d0ad46f0408b8fb62e5d61fedda1cfd8d62d7b248ba777d117b89e037",
+      "bytes": 3081,
+      "lines": 36
+    },
+    {
+      "id": "O60",
+      "name": "末代皇帝",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O60_末代皇帝.md",
+      "sha256": "3d139ad32234b006df3984fc87af0eef69b53c49b620d0e233bc6c64915e2b62",
+      "bytes": 3243,
+      "lines": 37
+    },
+    {
+      "id": "O61",
+      "name": "雨人",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O61_雨人.md",
+      "sha256": "31595b555965300664333df821b0450b50ff45a2b6da72b325f985b59e65a16e",
+      "bytes": 3322,
+      "lines": 37
+    },
+    {
+      "id": "O62",
+      "name": "为黛西小姐开车",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O62_为黛西小姐开车.md",
+      "sha256": "469befb299dca845b589b36e62c432c1016f9a5674aeee36a5ea99396125993b",
+      "bytes": 3453,
+      "lines": 37
+    },
+    {
+      "id": "O63",
+      "name": "与狼共舞",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O63_与狼共舞.md",
+      "sha256": "a9ad027c6b13ce25a58b8b9f23d09fddb8b4ef067f8677bcba7e2e8a5c44e4fe",
+      "bytes": 3120,
+      "lines": 36
+    },
+    {
+      "id": "O64",
+      "name": "沉默的羔羊",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O64_沉默的羔羊.md",
+      "sha256": "94ae3b3eae0eb29a8342be067c1a9041c0c586f9ca5144f20891e24216ec9e6b",
+      "bytes": 3304,
+      "lines": 36
+    },
+    {
+      "id": "O65",
+      "name": "不可饶恕",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O65_不可饶恕.md",
+      "sha256": "f769176e181ab1fa1ad8e46be4edd57ecd39e90eb05372fb7f03dd981672d9c4",
+      "bytes": 3162,
+      "lines": 36
+    },
+    {
+      "id": "O66",
+      "name": "辛德勒的名单",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O66_辛德勒的名单.md",
+      "sha256": "b6bda79b3464ee55a5f467316df535202900e69d2435f6ddaa499fb7bb610e65",
+      "bytes": 3342,
+      "lines": 38
+    },
+    {
+      "id": "O67",
+      "name": "阿甘正传",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O67_阿甘正传.md",
+      "sha256": "d841ae9d931c929a3874d206dc418ba6cc10eeaa7f03377b210ce2b5954b64b8",
+      "bytes": 3114,
+      "lines": 35
+    },
+    {
+      "id": "O68",
+      "name": "勇敢的心",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O68_勇敢的心.md",
+      "sha256": "07777ce5a23db00846bf2968dcfbb9e2f629ba1885a7daa709c1f4166b5b92d4",
+      "bytes": 3313,
+      "lines": 38
+    },
+    {
+      "id": "O69",
+      "name": "英国病人",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O69_英国病人.md",
+      "sha256": "9321575cd974451955e8eb6047d1eafbb47748f5212c8aefbbd76f875e375833",
+      "bytes": 3250,
+      "lines": 37
+    },
+    {
+      "id": "O6",
+      "name": "乱世春秋",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O6_乱世春秋.md",
+      "sha256": "38113c65af2080c555d84f18b62e2faa96dafe943c0385bda83b356a4f540ad7",
+      "bytes": 3197,
+      "lines": 37
+    },
+    {
+      "id": "O70",
+      "name": "泰坦尼克号",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O70_泰坦尼克号.md",
+      "sha256": "cb4fa36d9037599d59c2b5edd3cf87956155ba6bfb1c01bd69c6d160b4c9fbf2",
+      "bytes": 3202,
+      "lines": 35
+    },
+    {
+      "id": "O71",
+      "name": "莎翁情史",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O71_莎翁情史.md",
+      "sha256": "916ee4c71792cf79aca251a109f06b4e418d3cc606a241ae1dc0928293963153",
+      "bytes": 3429,
+      "lines": 38
+    },
+    {
+      "id": "O72",
+      "name": "美国丽人",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O72_美国丽人.md",
+      "sha256": "65178e91b502d888b299506e48ca71cf789f30f6d36b258a2007b25b2e817aff",
+      "bytes": 3219,
+      "lines": 36
+    },
+    {
+      "id": "O73",
+      "name": "角斗士",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O73_角斗士.md",
+      "sha256": "57c52480f808a9917cded741e435220f3bb8493fb7d7fddc6bd5255de7fb87b3",
+      "bytes": 3182,
+      "lines": 37
+    },
+    {
+      "id": "O74",
+      "name": "美丽心灵",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O74_美丽心灵.md",
+      "sha256": "42dcd785559cec5d4672d4ffe8e994257d2e7a8b1440422f87fb0866e61048a1",
+      "bytes": 3191,
+      "lines": 37
+    },
+    {
+      "id": "O75",
+      "name": "芝加哥",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O75_芝加哥.md",
+      "sha256": "447a47d70c3e9c9c199f159252add230b8a0834712684e969ea1b82251381bb3",
+      "bytes": 3099,
+      "lines": 37
+    },
+    {
+      "id": "O76",
+      "name": "指环王：王者无敌",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O76_指环王：王者无敌.md",
+      "sha256": "5242676c0cf382744d3e5b079af048a2172be239e64d12a2b3f7bee5b3935055",
+      "bytes": 3485,
+      "lines": 38
+    },
+    {
+      "id": "O77",
+      "name": "百万美元宝贝",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O77_百万美元宝贝.md",
+      "sha256": "78498c3202ca01d6ab686d2a1c601d017b47d61dde103611f3286a9501440567",
+      "bytes": 2971,
+      "lines": 35
+    },
+    {
+      "id": "O78",
+      "name": "撞车",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O78_撞车.md",
+      "sha256": "84983ee7ab895a0e143072575d8cc1fadcb45f3887702a29cbac5061f18ba232",
+      "bytes": 3084,
+      "lines": 35
+    },
+    {
+      "id": "O79",
+      "name": "无间行者",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O79_无间行者.md",
+      "sha256": "711e5dba3d8a305c146a46067419b3ebca432f18febc9a46b23792a49379f485",
+      "bytes": 3267,
+      "lines": 38
+    },
+    {
+      "id": "O7",
+      "name": "一夜风流",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O7_一夜风流.md",
+      "sha256": "a6baf183539e15415cc7be1f81e338b28c2f922a9dc7945a66aa63cb6233422d",
+      "bytes": 3278,
+      "lines": 37
+    },
+    {
+      "id": "O80",
+      "name": "老无所依",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O80_老无所依.md",
+      "sha256": "b5927157dac924bd3fffd617cda661f981c496e1c7a628c4340febc74218ed6a",
+      "bytes": 3202,
+      "lines": 37
+    },
+    {
+      "id": "O81",
+      "name": "贫民窟的百万富翁",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O81_贫民窟的百万富翁.md",
+      "sha256": "9aea7142f880e03cfbe226aa90b8d9014e035ae696e447210feef62cee8ce37c",
+      "bytes": 3291,
+      "lines": 37
+    },
+    {
+      "id": "O82",
+      "name": "拆弹部队",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O82_拆弹部队.md",
+      "sha256": "ff1c332e3fd26acaae24739bd34bc651ec9acd2cb984b34898a4aedbf6d6eb08",
+      "bytes": 3340,
+      "lines": 38
+    },
+    {
+      "id": "O83",
+      "name": "国王的演讲",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O83_国王的演讲.md",
+      "sha256": "97c12c903fcebb3051ae8b56a3223f77ccf3b4fc55ad91c5cc28a7a9a17cf6c7",
+      "bytes": 3275,
+      "lines": 37
+    },
+    {
+      "id": "O84",
+      "name": "艺术家",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O84_艺术家.md",
+      "sha256": "d28c386ce50369f9a8eb63e6b4660e0d1ea458edfebaf8ac88b6e4d785f5c324",
+      "bytes": 3373,
+      "lines": 39
+    },
+    {
+      "id": "O85",
+      "name": "逃离德黑兰",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O85_逃离德黑兰.md",
+      "sha256": "94485321f72950840bc753379094775b63259b4eb69c9979971e3b4661b31fe8",
+      "bytes": 2726,
+      "lines": 37
+    },
+    {
+      "id": "O86",
+      "name": "为奴十二年",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O86_为奴十二年.md",
+      "sha256": "6d92bc3904cf16462d5778c30a6b1179313ef3ab4ffba227700c103da8034aaf",
+      "bytes": 2841,
+      "lines": 35
+    },
+    {
+      "id": "O87",
+      "name": "鸟人",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O87_鸟人.md",
+      "sha256": "1e94cebb399e5fe738f7f8a0aaa61810e6ec9fc09e9b4a24811d1ccdad33a5ee",
+      "bytes": 3319,
+      "lines": 37
+    },
+    {
+      "id": "O88",
+      "name": "聚焦",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O88_聚焦.md",
+      "sha256": "fee3d678d50ffd73d4587fa1bf8320f134966681720227b0c7a92bde5693790d",
+      "bytes": 3164,
+      "lines": 37
+    },
+    {
+      "id": "O89",
+      "name": "月光男孩",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O89_月光男孩.md",
+      "sha256": "376af0b50c2833ce6027521dcdebe3a3ebe58696a04b7fcaf1894925e4d41992",
+      "bytes": 3170,
+      "lines": 37
+    },
+    {
+      "id": "O8",
+      "name": "叛舰喋血记",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O8_叛舰喋血记.md",
+      "sha256": "eb788ab3db8048778f209b3071a11fd8085a2cecab62f25837910611594a4fe2",
+      "bytes": 2987,
+      "lines": 35
+    },
+    {
+      "id": "O90",
+      "name": "水形物语",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O90_水形物语.md",
+      "sha256": "79cd19af831410146af6ac63884e959c1b9ff49a4abafa22f8ad78c82d547e48",
+      "bytes": 3296,
+      "lines": 38
+    },
+    {
+      "id": "O91",
+      "name": "绿皮书",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O91_绿皮书.md",
+      "sha256": "fe47f46f4880cc208747e3995df3f9abc7d77ea373f7e403750e07c7424cfaf4",
+      "bytes": 3130,
+      "lines": 36
+    },
+    {
+      "id": "O92",
+      "name": "寄生虫",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O92_寄生虫.md",
+      "sha256": "3c617f45e7412019027b1191cc1307eb8c60dae19e79cf06a17e4ba8d020aac5",
+      "bytes": 3370,
+      "lines": 37
+    },
+    {
+      "id": "O93",
+      "name": "无依之地",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O93_无依之地.md",
+      "sha256": "c857e5c42291cd782a6aac910e1e5e2ddecb38e07f68d6c1436bdf189c3309c1",
+      "bytes": 2868,
+      "lines": 35
+    },
+    {
+      "id": "O94",
+      "name": "健听女孩",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O94_健听女孩.md",
+      "sha256": "f54cb189f0518bae123a0349a2a69e1217f2114007c1e68e5eb9dd8565c8e643",
+      "bytes": 3025,
+      "lines": 36
+    },
+    {
+      "id": "O95",
+      "name": "瞬息全宇宙",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O95_瞬息全宇宙.md",
+      "sha256": "591a5b348a555d7caa3bc3abdd963e25f8adbef925181de765bf521dec669200",
+      "bytes": 4086,
+      "lines": 43
+    },
+    {
+      "id": "O96",
+      "name": "奥本海默",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O96_奥本海默.md",
+      "sha256": "a3dd2b56005d0c849e08e9d00d373e725e5e2f362811a990a2fd2c67791a021f",
+      "bytes": 3459,
+      "lines": 39
+    },
+    {
+      "id": "O97",
+      "name": "阿诺拉",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O97_阿诺拉.md",
+      "sha256": "72ea82970ec66c5518efc84aa044a4da5db3067a9cc9907924a2e2e5cae69fda",
+      "bytes": 3299,
+      "lines": 38
+    },
+    {
+      "id": "O98",
+      "name": "一战再战",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O98_一战再战.md",
+      "sha256": "10a3a4b308b4d170991825eb6a963f16e3f6a89a540b55fcff609a684adc2767",
+      "bytes": 3552,
+      "lines": 39
+    },
+    {
+      "id": "O9",
+      "name": "歌舞大王齐格飞",
+      "kind": "prompt",
+      "path": "风格提示词/O_奥斯卡98部/O9_歌舞大王齐格飞.md",
+      "sha256": "d8145f5dd6edd407734ec3a5c6a901963a524c049743947e2cd44c1b0336dd88",
+      "bytes": 3176,
+      "lines": 37
+    },
+    {
+      "id": "R1",
+      "name": "霓虹雨夜 · 电影感",
+      "kind": "prompt",
+      "path": "风格提示词/R_照参考学来的/R1_霓虹雨夜 · 电影感.md",
+      "sha256": "9a92da20ab1723907c5f067e64e8895a59ce28874de8fbe0ba0cad4c6746920f",
+      "bytes": 795,
+      "lines": 22
+    },
+    {
+      "id": "R2",
+      "name": "80–90 年代复古日漫",
+      "kind": "prompt",
+      "path": "风格提示词/R_照参考学来的/R2_80–90 年代复古日漫.md",
+      "sha256": "bd3ac119f2b9527ecfa8f5347cf3cfb991dd8c3083e6c05f850ec71ae6c90c2d",
+      "bytes": 765,
+      "lines": 22
+    },
+    {
+      "id": "R3",
+      "name": "美式漫画 · 潮流涂鸦",
+      "kind": "prompt",
+      "path": "风格提示词/R_照参考学来的/R3_美式漫画 · 潮流涂鸦.md",
+      "sha256": "289c281bae051abedac0407b67180eec6176cfb9cf52e7815b734e9f1d263147",
+      "bytes": 747,
+      "lines": 22
+    },
+    {
+      "id": "R4",
+      "name": "末日工业 · 暗黑科幻",
+      "kind": "prompt",
+      "path": "风格提示词/R_照参考学来的/R4_末日工业 · 暗黑科幻.md",
+      "sha256": "15731a86734f81a0088c48dc6d762fe476c159a13bb7527f088841c9913a8317",
+      "bytes": 744,
+      "lines": 22
+    },
+    {
+      "id": "R5",
+      "name": "像素赛博 · 复古游戏",
+      "kind": "prompt",
+      "path": "风格提示词/R_照参考学来的/R5_像素赛博 · 复古游戏.md",
+      "sha256": "1b80c44b18bb91b538721402eb683e4b63d4be12bd8b6965372b7d29003ae7f5",
+      "bytes": 801,
+      "lines": 22
+    },
+    {
+      "id": "R6",
+      "name": "东方赛博 · 国风幻想",
+      "kind": "prompt",
+      "path": "风格提示词/R_照参考学来的/R6_东方赛博 · 国风幻想.md",
+      "sha256": "b40f56414b17854d7c69099d16c3e15c2cc733b8eaa5cbf4b35ea17089896d79",
+      "bytes": 1176,
+      "lines": 22
+    },
+    {
+      "id": "R7",
+      "name": "扁平插画 · 黄昏屋顶",
+      "kind": "prompt",
+      "path": "风格提示词/R_照参考学来的/R7_扁平插画 · 黄昏屋顶.md",
+      "sha256": "7bbbb1b65571f8ff16e3984eb18151c546a56119333e54e9e4b81e3b5e6d7fd4",
+      "bytes": 705,
+      "lines": 22
+    },
+    {
+      "id": "V10",
+      "name": "极光与毛玻璃",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V10_极光与毛玻璃.md",
+      "sha256": "cf10181147c72ed9c295ea76e553c619236b9bdeb03e64bb6c4480401580d636",
+      "bytes": 7988,
+      "lines": 103
+    },
+    {
+      "id": "V11",
+      "name": "包豪斯几何",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V11_包豪斯几何.md",
+      "sha256": "5c30fde570fc8bc7bb865b9b0702c41098c9bb071cc70af70a2d5c8a549f25f8",
+      "bytes": 8099,
+      "lines": 103
+    },
+    {
+      "id": "V12",
+      "name": "80 年代合成波 · VHS",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V12_80 年代合成波 · VHS.md",
+      "sha256": "97124d445c3e5879c7b50c9bf874b122f8d4d04cec8fde24b49a67bd9832ba61",
+      "bytes": 8089,
+      "lines": 102
+    },
+    {
+      "id": "V13",
+      "name": "像素",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V13_像素.md",
+      "sha256": "3eed82912a91ffca3b453510be2cf69c8ffcf46c9f34944470eee286cc3eeea0",
+      "bytes": 7723,
+      "lines": 103
+    },
+    {
+      "id": "V14",
+      "name": "液态流动",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V14_液态流动.md",
+      "sha256": "92ed318f86c35c7c3d8304e8ddbab415dc4ac07164e97676f2440ed8039cf7c8",
+      "bytes": 7759,
+      "lines": 105
+    },
+    {
+      "id": "V15",
+      "name": "综艺花字",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V15_综艺花字.md",
+      "sha256": "ad55084d2ff0fed0f6bdb44d7ee032c3b851613e7a3775d8100bd93379d7c868",
+      "bytes": 8096,
+      "lines": 102
+    },
+    {
+      "id": "V1",
+      "name": "逐帧手绘 · 抖动线条",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V1_逐帧手绘 · 抖动线条.md",
+      "sha256": "ec812502f6e2bfd00ab14b213c22ec71888e5150f4984b50af32b2f3f6f72dbc",
+      "bytes": 7950,
+      "lines": 102
+    },
+    {
+      "id": "V2",
+      "name": "等距 2.5D",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V2_等距 2.5D.md",
+      "sha256": "f754e945057e10ef22714efe3f0449813ebd0cc8476d0eac95301bdd699a560d",
+      "bytes": 8112,
+      "lines": 104
+    },
+    {
+      "id": "V3",
+      "name": "扁平矢量",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V3_扁平矢量.md",
+      "sha256": "a6008465517479a63e70d40c34114c4fe014516d1ce741b0859f802e007de7bf",
+      "bytes": 8378,
+      "lines": 105
+    },
+    {
+      "id": "V4",
+      "name": "线条画",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V4_线条画.md",
+      "sha256": "b349f0d72ffe66b665cf3dff3c8a2f13c896c87cbf740fe9a28c5df3cdb66e41",
+      "bytes": 7889,
+      "lines": 102
+    },
+    {
+      "id": "V5",
+      "name": "3D 渲染",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V5_3D 渲染.md",
+      "sha256": "14bf0bb01d8bdf118f73de81116454f0c7c22a380c736ff7cde6acaeb3fdac40",
+      "bytes": 8012,
+      "lines": 103
+    },
+    {
+      "id": "V6",
+      "name": "形变",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V6_形变.md",
+      "sha256": "c63e68216cbc41b97116e9db9509dcef3909b378704e7c229614996194d35b94",
+      "bytes": 7690,
+      "lines": 102
+    },
+    {
+      "id": "V7",
+      "name": "贴纸讲解",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V7_贴纸讲解.md",
+      "sha256": "31918e3ff5abd2418fd07360f4e097ffa37caacd094d94a0052f8a1f512a0297",
+      "bytes": 8148,
+      "lines": 103
+    },
+    {
+      "id": "V8",
+      "name": "赛博朋克界面",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V8_赛博朋克界面.md",
+      "sha256": "a35d165df668938054c7a5b8a1010675d6e7d7f3a504d3897cf1d0ef02588486",
+      "bytes": 7893,
+      "lines": 102
+    },
+    {
+      "id": "V9",
+      "name": "拼贴 · 剪贴",
+      "kind": "prompt",
+      "path": "风格提示词/V_mg-styles-15/V9_拼贴 · 剪贴.md",
+      "sha256": "4d8eb2621faa8e6a03f4dc0b886689b4b7bef801387e84bffda4678ffbf94100",
+      "bytes": 7875,
+      "lines": 102
+    },
+    {
+      "id": "X10",
+      "name": "粒子",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X10_粒子.md",
+      "sha256": "7c39219706c220eebfaf9b2894c23d21515b8cabeb0148f9986af5896d651578",
+      "bytes": 1075,
+      "lines": 28
+    },
+    {
+      "id": "X11",
+      "name": "翻牌显示板",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X11_翻牌显示板.md",
+      "sha256": "c32305d36758208b253741c3fa238ba2ee2dbbd0cde654bf7665b417223ccf93",
+      "bytes": 1152,
+      "lines": 25
+    },
+    {
+      "id": "X12",
+      "name": "霓虹灯牌",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X12_霓虹灯牌.md",
+      "sha256": "31a85aba48f0fd5fbc6814256f27690b5c1b60bdcf1019df573027d2b94ce4d6",
+      "bytes": 1020,
+      "lines": 25
+    },
+    {
+      "id": "X13",
+      "name": "16-bit 街机",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X13_16-bit 街机.md",
+      "sha256": "3bb88ce21fc3743a74afdb71e7686c793a9f3396ebc76c517019e0df47bf27a2",
+      "bytes": 1072,
+      "lines": 21
+    },
+    {
+      "id": "X14",
+      "name": "CRT 终端",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X14_CRT 终端.md",
+      "sha256": "7ac205769f15f0cff2e14abef887d432c9cc183639e301fb67e6d6e20aed386d",
+      "bytes": 1066,
+      "lines": 21
+    },
+    {
+      "id": "X15",
+      "name": "热敏小票",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X15_热敏小票.md",
+      "sha256": "2fe02d460698b921afb0d79592bc3c3b9351f2e875888a31eaa23cbad50aa187",
+      "bytes": 1013,
+      "lines": 22
+    },
+    {
+      "id": "X16",
+      "name": "地铁线路图",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X16_地铁线路图.md",
+      "sha256": "b4d81b9abdac7c4e99c27ef6608e5dd6ae8e5296dd03bac6a1c3eaaf506643f0",
+      "bytes": 1047,
+      "lines": 22
+    },
+    {
+      "id": "X17",
+      "name": "蓝图",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X17_蓝图.md",
+      "sha256": "f651c31fd400e9a2fcb9b6c074636c43b77a86ef40f362c82bbbeba03fca850b",
+      "bytes": 981,
+      "lines": 22
+    },
+    {
+      "id": "X18",
+      "name": "漫画书",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X18_漫画书.md",
+      "sha256": "5f1cdbe9829f5a7419955f8fa88bc3042d26eab91d3df332531a3ec5ea4b5de2",
+      "bytes": 4708,
+      "lines": 25
+    },
+    {
+      "id": "X19",
+      "name": "纪录片",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X19_纪录片.md",
+      "sha256": "01bbb96ad03d23da87f1b1cf94fd577806ede74b01b016b461e36ecd9cc1f04e",
+      "bytes": 5821,
+      "lines": 25
+    },
+    {
+      "id": "X1",
+      "name": "手绘",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X1_手绘.md",
+      "sha256": "81b5bacea246c8e0a23cfd5c2b842bcaf2b5143be8167633f870b11d61d97b3f",
+      "bytes": 1970,
+      "lines": 29
+    },
+    {
+      "id": "X20",
+      "name": "博物馆展览",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X20_博物馆展览.md",
+      "sha256": "000a2ee86af152142762d92b891922bd7fec2c1d1e4daa0ef86b7bd3fe26976b",
+      "bytes": 5276,
+      "lines": 26
+    },
+    {
+      "id": "X21",
+      "name": "突发新闻",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X21_突发新闻.md",
+      "sha256": "0ee68f6c4ec6b7339991d245db5f2049483af0cfbb1801f483da9f86ba3d7982",
+      "bytes": 5374,
+      "lines": 25
+    },
+    {
+      "id": "X22",
+      "name": "侦探线索板",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X22_侦探线索板.md",
+      "sha256": "89b54fd640e365c2460b294d9da849d6929fc4084392975edab6cedb6c472175",
+      "bytes": 4820,
+      "lines": 25
+    },
+    {
+      "id": "X23",
+      "name": "绘本",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X23_绘本.md",
+      "sha256": "4ab61462043ed5f0996f1da181506a5cfe98b51a346f35e98ee2c73b363c9dd7",
+      "bytes": 5160,
+      "lines": 25
+    },
+    {
+      "id": "X24",
+      "name": "RPG 任务",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X24_RPG 任务.md",
+      "sha256": "550d62f2d20108005683e481e37b270c28c5cd9835300db0d3cb97c2e9a4ca74",
+      "bytes": 4613,
+      "lines": 25
+    },
+    {
+      "id": "X25",
+      "name": "天气预报",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X25_天气预报.md",
+      "sha256": "f3ccf054bb27ed1c4483f20b3bd47a034c1691b263b3f4747b49ef38cb2aec96",
+      "bytes": 4371,
+      "lines": 24
+    },
+    {
+      "id": "X26",
+      "name": "电视购物",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X26_电视购物.md",
+      "sha256": "18aa5ce046d6af220e7cb59d829e9dc2f6e2db18fafa9e55dd28e42769eb2c83",
+      "bytes": 5818,
+      "lines": 25
+    },
+    {
+      "id": "X27",
+      "name": "体育直播",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X27_体育直播.md",
+      "sha256": "83db0f738b274212c37c23df1a422c8a966c632b75b1b1fb4fb51b84636ca430",
+      "bytes": 5696,
+      "lines": 30
+    },
+    {
+      "id": "X28",
+      "name": "组装说明书",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X28_组装说明书.md",
+      "sha256": "3438f084302a0a2bab9b1525248198eef5f214a9919545a656d532eb55acac29",
+      "bytes": 5062,
+      "lines": 25
+    },
+    {
+      "id": "X29",
+      "name": "白板讲课",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X29_白板讲课.md",
+      "sha256": "59799e69e0848dc7a689675a172afff55a2f1e974cfe14071308855a69c35561",
+      "bytes": 4404,
+      "lines": 25
+    },
+    {
+      "id": "X2",
+      "name": "品牌动态图形",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X2_品牌动态图形.md",
+      "sha256": "d242541e35deb31bc7cf7bf0a62116687b5ab78fb134b64cbd7e49b2a9d184d7",
+      "bytes": 2001,
+      "lines": 29
+    },
+    {
+      "id": "X30",
+      "name": "电影预告片",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X30_电影预告片.md",
+      "sha256": "dced129fc0ede1c6ae636e7d63900567060daaf0996ebbb8fa0c2257594a4cda",
+      "bytes": 5209,
+      "lines": 25
+    },
+    {
+      "id": "X31",
+      "name": "数学证明讲课",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X31_数学证明讲课.md",
+      "sha256": "42a959581c50dbf8b8af773c0c6fff749c92225af7a383b91ee21b95e667c3bf",
+      "bytes": 5068,
+      "lines": 25
+    },
+    {
+      "id": "X3",
+      "name": "沙画",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X3_沙画.md",
+      "sha256": "e9647469bf0b4a5111ff20200d20117bdcce2aa79eb21ed342997afa9715bc93",
+      "bytes": 1791,
+      "lines": 30
+    },
+    {
+      "id": "X4",
+      "name": "歌词 MV",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X4_歌词 MV.md",
+      "sha256": "4e1ff1814cafaa86e9963421e02fe704dd0dc5a950a3474ac34abdfc19b76ed8",
+      "bytes": 1966,
+      "lines": 31
+    },
+    {
+      "id": "X5",
+      "name": "卡点素材剪辑",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X5_卡点素材剪辑.md",
+      "sha256": "c628bb9e06f50472f72d94c41413b8e3203b714dddcefac3b4abad94f130faef",
+      "bytes": 2195,
+      "lines": 36
+    },
+    {
+      "id": "X6",
+      "name": "界面形变",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X6_界面形变.md",
+      "sha256": "dc16f18f27a7bf0ad3cf46d9b24de732d3b94f753335155158eea0ba4bb95d4b",
+      "bytes": 1615,
+      "lines": 26
+    },
+    {
+      "id": "X7",
+      "name": "英雄漫画",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X7_英雄漫画.md",
+      "sha256": "1382744e1e1ef2911b60b3b1278b544b0250bcd3eec7d7a6f5f9e62984ed8f1c",
+      "bytes": 1324,
+      "lines": 26
+    },
+    {
+      "id": "X8",
+      "name": "手账剪贴本",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X8_手账剪贴本.md",
+      "sha256": "5aa1fee5214590c898614d884c35989f5ba95088484e61fc31edf8d2e4f8def6",
+      "bytes": 1228,
+      "lines": 26
+    },
+    {
+      "id": "X9",
+      "name": "撕纸拼贴",
+      "kind": "prompt",
+      "path": "风格提示词/X_code-video/X9_撕纸拼贴.md",
+      "sha256": "1e4a931008ab8bdf6ddf6e3a4c9473f4d991ceb4d6b859e34a648e6604cdab50",
+      "bytes": 1762,
+      "lines": 26
+    },
+    {
+      "id": "Z10",
+      "name": "木版画",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z10_木版画.md",
+      "sha256": "a908a85fef24a6a302419febed45dbb1c76901ea49c5b3b42e05294b139364d0",
+      "bytes": 2546,
+      "lines": 44
+    },
+    {
+      "id": "Z11",
+      "name": "京剧脸谱",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z11_京剧脸谱.md",
+      "sha256": "dce85eb7b397e3c234e3ab1da4777fdd0051f01b5989dc2a7e932a73f403fb60",
+      "bytes": 2874,
+      "lines": 49
+    },
+    {
+      "id": "Z12",
+      "name": "书法",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z12_书法.md",
+      "sha256": "fcac1e3057d1245f6e8ee214ad6f07131f90eefe469c1c0adeeb33929e776113",
+      "bytes": 2701,
+      "lines": 57
+    },
+    {
+      "id": "Z13",
+      "name": "水墨漫画",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z13_水墨漫画.md",
+      "sha256": "ce8197793567da578083976dd565e4d892eca8328a1a6d5f76b26908585be5e7",
+      "bytes": 2581,
+      "lines": 53
+    },
+    {
+      "id": "Z14",
+      "name": "彩铅手绘",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z14_彩铅手绘.md",
+      "sha256": "de95124e6d4d1c181ebc7940a5cc79d432f80e1eb3d56623d4915c7bfb2a3c43",
+      "bytes": 3257,
+      "lines": 57
+    },
+    {
+      "id": "Z15",
+      "name": "温暖水彩科普卡",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z15_温暖水彩科普卡.md",
+      "sha256": "9ba0a1107e4ffdd5320da1c0f4553b7b7d28b28390957ebf9beeaec8009da0b3",
+      "bytes": 14575,
+      "lines": 325
+    },
+    {
+      "id": "Z1",
+      "name": "水墨",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z1_水墨.md",
+      "sha256": "91130d36e3959ebab286c092ba64887d51bd14cdaf6d1c2da1878ec9b60b3c6e",
+      "bytes": 2524,
+      "lines": 43
+    },
+    {
+      "id": "Z2",
+      "name": "工笔",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z2_工笔.md",
+      "sha256": "8e96b12fc5945cb573fc6fda86614c7c3736d8e5a1cc1f01df4b916a83fb37f2",
+      "bytes": 2638,
+      "lines": 48
+    },
+    {
+      "id": "Z3",
+      "name": "写意",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z3_写意.md",
+      "sha256": "d39680441c5870145f7bfda89f2fffa3444693a4d1daec24dea63ceb0148a27c",
+      "bytes": 2387,
+      "lines": 40
+    },
+    {
+      "id": "Z4",
+      "name": "山水",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z4_山水.md",
+      "sha256": "c0b60d4f142c8b18e41afba21a43b7f11619c5908aee184743ce6685ca5212f3",
+      "bytes": 2653,
+      "lines": 54
+    },
+    {
+      "id": "Z5",
+      "name": "剪纸",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z5_剪纸.md",
+      "sha256": "cf3546f8875daa0ec18266fd52b115403a21cba601c49a337b62d26f1ba66667",
+      "bytes": 6897,
+      "lines": 117
+    },
+    {
+      "id": "Z6",
+      "name": "年画",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z6_年画.md",
+      "sha256": "1287e9849483e2ac5da66f5d68f0e45a6482ffc4a4ce9b9c380d0ad4337f95de",
+      "bytes": 2735,
+      "lines": 44
+    },
+    {
+      "id": "Z7",
+      "name": "皮影",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z7_皮影.md",
+      "sha256": "c098a8d90fe7e2387281ee31a718ca72881c8bd46a844ab1e1e0b25b83fab41d",
+      "bytes": 2547,
+      "lines": 40
+    },
+    {
+      "id": "Z8",
+      "name": "敦煌",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z8_敦煌.md",
+      "sha256": "4ee462901e9d9bf1b0dfcda21eaa2136f4fb2e03b6cde7a180d8e29ba12fcb96",
+      "bytes": 2412,
+      "lines": 47
+    },
+    {
+      "id": "Z9",
+      "name": "青花",
+      "kind": "prompt",
+      "path": "风格提示词/Z_中国风/Z9_青花.md",
+      "sha256": "17fd6c282fa2b79bd20e4d744d98d9d91edbe1700214abab508c30c393770f29",
+      "bytes": 3113,
+      "lines": 61
+    },
+    {
+      "id": "B6",
+      "name": "光速穿梭·爆炸·重聚_同一份提示词",
+      "kind": "example",
+      "path": "示例/B6_光速穿梭·爆炸·重聚_同一份提示词/提示词.md",
+      "sha256": "7c4356b4a72cd16b6df892cf644929f596c199061a9b07dab3428cc7f38d00f9",
+      "bytes": 9029,
+      "lines": 95
+    },
+    {
+      "id": "X7",
+      "name": "英雄漫画_只给一句话",
+      "kind": "example",
+      "path": "示例/X7_英雄漫画_只给一句话/提示词.md",
+      "sha256": "f7f14a49374d6d1bfc16c6dd643826d47895359f196ce1c53f8e2b92a44f5662",
+      "bytes": 534,
+      "lines": 7
+    }
+  ],
+  "content_included": false,
+  "search_is_semantic_judgment": false
+}
